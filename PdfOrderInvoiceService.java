@@ -32,13 +32,12 @@ public class PdfOrderInvoiceService {
         Font headFont = FontFactory.getFont(FontFactory.HELVETICA_BOLD, 10, Color.WHITE);
         Font bodyFont = FontFactory.getFont(FontFactory.HELVETICA, 9.5f, Color.BLACK);
 
-        Paragraph header = new Paragraph("VELVET — ORDER / QUOTE SHEET", titleFont);
+        Paragraph header = new Paragraph("VELVET - ORDER / QUOTE SHEET", titleFont);
         header.setSpacingAfter(4);
         doc.add(header);
         doc.add(new Paragraph("Order Code: " + orderCode + "  |  Pricing: Upon Request", subFont));
         doc.add(new Paragraph(" "));
 
-        // Customer details table
         PdfPTable customerTable = new PdfPTable(2);
         customerTable.setWidthPercentage(100);
         customerTable.setSpacingAfter(14);
@@ -50,7 +49,6 @@ public class PdfOrderInvoiceService {
         addMetaRow(customerTable, "Notes", notes == null || notes.isBlank() ? "-" : notes, headFont, bodyFont);
         doc.add(customerTable);
 
-        // Full order items table
         PdfPTable table = new PdfPTable(new float[]{1.1f, 2.8f, 1.8f, 1.8f, 1.0f});
         table.setWidthPercentage(100);
         String[] headers = {"SKU", "Product", "Dimensions", "Packaging", "Qty"};

@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.velvet</groupId>
     <artifactId>velvet-v12</artifactId>
-    <version>12.1.0</version>
+    <version>12.2.0</version>
     <properties>
         <java.version>17</java.version>
     </properties>
