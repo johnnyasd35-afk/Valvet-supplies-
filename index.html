@@ -3,12 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Velvet V12.2</title>
+  <title>Velvet V12.3 — Catalog & Order PDF</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background:#0f172a; color:#f8fafc; margin:0; padding:2rem; }
+    .box { max-width:760px; margin:auto; background:#1e293b; padding:1.5rem; border-radius:12px; border:1px solid #334155; }
+    h2 { color:#d4af37; margin-top:0; }
+    input, textarea, button { width:100%; box-sizing:border-box; padding:.65rem; margin:.4rem 0 1rem; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; }
+    button { background:#d4af37; color:#111; font-weight:700; cursor:pointer; border:none; }
+    #statusMsg { margin-top:.8rem; font-weight:600; color:#10b981; }
+  </style>
 </head>
-<body style="font-family:system-ui,sans-serif;background:#0f172a;color:#f8fafc;padding:2rem">
-  <div style="max-width:720px;margin:auto;background:#1e293b;padding:1.5rem;border-radius:12px">
-    <h2>Velvet V12.2 - Order PDF Request</h2>
-    <p style="color:#94a3b8">Files are flat at the repository root so GitHub and Render detect ./Dockerfile cleanly.</p>
+<body>
+  <div class="box">
+    <h2>Velvet V12.3 — إرسال طلب (PDF تلقائي إلى Velvetusa@outlook.com)</h2>
+    <form id="orderForm">
+      <input name="customerName" placeholder="اسم العميل" required />
+      <input name="companyName" placeholder="اسم الشركة" required />
+      <input name="email" type="email" placeholder="البريد الإلكتروني للعميل" required />
+      <input name="phone" placeholder="رقم الهاتف" required />
+      <input name="address" placeholder="عنوان الشحن" required />
+      <textarea name="notes" placeholder="ملاحظات إضافية"></textarea>
+      <button type="submit">إرسال الطلب وتوليد ملف PDF</button>
+    </form>
+    <div id="statusMsg"></div>
   </div>
+  <script src="/app.js"></script>
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const customerData = Object.fromEntries(fd.entries());
+      const items = [{ sku: 'VLV-001', name: 'Luxury Coffee Table', dimensions: '120x60x45 cm', packaging: '1 pc / carton', qty: '2' }];
+      try {
+        const out = await submitOrderRequest(customerData, items);
+        document.getElementById('statusMsg').textContent = `تم الإرسال (${out.orderCode}) إلى ${out.sentTo}`;
+      } catch (err) {
+        document.getElementById('statusMsg').style.color = '#f59e0b';
+        document.getElementById('statusMsg').textContent = 'تعذر الإرسال، يرجى التأكد من إعدادات البريد (SMTP) في Render.';
+      }
+    });
+  </script>
 </body>
 </html>

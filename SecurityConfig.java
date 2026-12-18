@@ -21,7 +21,7 @@ public class SecurityConfig {
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/admin.html", "/api/admin/**").hasRole("OWNER_ADMIN")
-                .requestMatchers("/", "/index.html", "/assets/**", "/images/**", "/api/products/**", "/api/orders/**").permitAll()
+                .requestMatchers("/", "/index.html", "/app.js", "/assets/**", "/images/**", "/api/products/**", "/api/orders/**").permitAll()
                 .anyRequest().authenticated()
             )
             .formLogin(form -> form.permitAll())
