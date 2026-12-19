@@ -1,0 +1,2867 @@
+[
+  {
+    "sku": "VT-0001",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Forks Unwrapped | Black",
+      "ar": "[1,000 قطعة] شوك بلاستيكية PP ثقيلة غير مغلفة | أسود",
+      "es": "[1,000 unidades] Tenedores de plástico PP resistentes sin envolver | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0002",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Forks Unwrapped | White",
+      "ar": "[1,000 قطعة] شوك بلاستيكية PP ثقيلة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Tenedores de plástico PP resistentes sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0003",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Forks Wrapped | Black",
+      "ar": "[1,000 قطعة] شوك بلاستيكية PP ثقيلة مغلفة | أسود",
+      "es": "[1,000 unidades] Tenedores de plástico PP resistentes envueltos | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0004",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Forks Wrapped | White",
+      "ar": "[1,000 قطعة] شوك بلاستيكية PP ثقيلة مغلفة | أبيض",
+      "es": "[1,000 unidades] Tenedores de plástico PP resistentes envueltos | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0005",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Medium Weight Forks Unwrapped | White",
+      "ar": "[1,000 قطعة] شوك بلاستيكية PP متوسطة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Tenedores de plástico PP de resistencia media sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0006",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Knives Unwrapped | Black",
+      "ar": "[1,000 قطعة] سكاكين بلاستيكية PP ثقيلة غير مغلفة | أسود",
+      "es": "[1,000 unidades] Cuchillos de plástico PP resistentes sin envolver | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0007",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Knives Unwrapped | White",
+      "ar": "[1,000 قطعة] سكاكين بلاستيكية PP ثقيلة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Cuchillos de plástico PP resistentes sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0008",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Knives Wrapped | Black",
+      "ar": "[1,000 قطعة] سكاكين بلاستيكية PP ثقيلة مغلفة | أسود",
+      "es": "[1,000 unidades] Cuchillos de plástico PP resistentes envueltos | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0009",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Knives Wrapped | White",
+      "ar": "[1,000 قطعة] سكاكين بلاستيكية PP ثقيلة مغلفة | أبيض",
+      "es": "[1,000 unidades] Cuchillos de plástico PP resistentes envueltos | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0010",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Medium Weight Knives Unwrapped | White",
+      "ar": "[1,000 قطعة] سكاكين بلاستيكية PP متوسطة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Cuchillos de plástico PP de resistencia media sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0011",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Tea Spoons Unwrapped | Black",
+      "ar": "[1,000 قطعة] ملاعق شاي بلاستيكية PP ثقيلة غير مغلفة | أسود",
+      "es": "[1,000 unidades] Cucharitas de té de plástico PP resistentes sin envolver | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0012",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Tea Spoons Unwrapped | White",
+      "ar": "[1,000 قطعة] ملاعق شاي بلاستيكية PP ثقيلة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Cucharitas de té de plástico PP resistentes sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0013",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Tea Spoons Wrapped | Black",
+      "ar": "[1,000 قطعة] ملاعق شاي بلاستيكية PP ثقيلة مغلفة | أسود",
+      "es": "[1,000 unidades] Cucharitas de té de plástico PP resistentes envueltas | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0014",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Tea Spoons Wrapped | White",
+      "ar": "[1,000 قطعة] ملاعق شاي بلاستيكية PP ثقيلة مغلفة | أبيض",
+      "es": "[1,000 unidades] Cucharitas de té de plástico PP resistentes envueltas | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0015",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Medium Weight Tea Spoons Unwrapped | White",
+      "ar": "[1,000 قطعة] ملاعق شاي بلاستيكية PP متوسطة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Cucharitas de té de plástico PP de resistencia media sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0016",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Soup Spoons Unwrapped | White",
+      "ar": "[1,000 قطعة] ملاعق شوربة بلاستيكية PP ثقيلة غير مغلفة | أبيض",
+      "es": "[1,000 unidades] Cucharas soperas de plástico PP resistentes sin envolver | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0017",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[1,000 Ct] PP Plastic Heavy Weight Soup Spoons Unwrapped | Black",
+      "ar": "[1,000 قطعة] ملاعق شوربة بلاستيكية PP ثقيلة غير مغلفة | أسود",
+      "es": "[1,000 unidades] Cucharas soperas de plástico PP resistentes sin envolver | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "1,000 Ct"
+  },
+  {
+    "sku": "VT-0018",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[500 Ct] PP Plastic Medium Weight Cutlery Kits with Salt and Pepper | White",
+      "ar": "[500 قطعة] أطقم أدوات مائدة بلاستيكية PP متوسطة مع الملح والفلفل | أبيض",
+      "es": "[500 unidades] Juegos de cubiertos de plástico PP de resistencia media con sal y pimienta | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "500 Ct"
+  },
+  {
+    "sku": "VT-0019",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[250 Ct] PP Plastic Medium Weight Cutlery Kits with Salt and Pepper | White",
+      "ar": "[250 قطعة] أطقم أدوات مائدة بلاستيكية PP متوسطة مع الملح والفلفل | أبيض",
+      "es": "[250 unidades] Juegos de cubiertos de plástico PP de resistencia media con sal y pimienta | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "250 Ct"
+  },
+  {
+    "sku": "VT-0020",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[250 Ct] PP Plastic Heavy Weight Cutlery Kits with Salt and Pepper | Black",
+      "ar": "[250 قطعة] أطقم أدوات مائدة بلاستيكية PP ثقيلة مع الملح والفلفل | أسود",
+      "es": "[250 unidades] Juegos de cubiertos de plástico PP resistentes con sal y pimienta | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "250 Ct"
+  },
+  {
+    "sku": "VT-0021",
+    "category": "Disposable Utensils",
+    "name": {
+      "en": "[100 Ct] 17.5\" × 15.5\" Pre-Rolled Linen-Feel Napkin and Extra Heavy Weight PS Plastic Cutlery Kits | Black",
+      "ar": "[100 قطعة] 17.5\" × 15.5\" طقم أدوات مائدة بلاستيكية PS فائقة المتانة مع منديل ملفوف مسبقًا بملمس الكتان | أسود",
+      "es": "[100 unidades] 17.5\" × 15.5\" Juego de cubiertos de plástico PS extrarresistentes y servilleta preenrollada de tacto lino | Negro"
+    },
+    "categoryLabel": {
+      "en": "Disposable Utensils",
+      "ar": "أدوات مائدة للاستعمال مرة واحدة",
+      "es": "Cubiertos desechables"
+    },
+    "pack": "100 Ct"
+  },
+  {
+    "sku": "VT-0022",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 6\" Microwaveable Mineral Filled PP Hinged Containers | Black",
+      "ar": "[150 قطعة] 9\" x 6\" عبوات PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | أسود",
+      "es": "[150 unidades] 9\" x 6\" Envases articulados de PP con carga mineral aptos para microondas | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0023",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" Microwaveable Mineral-Filled PP Hinged Food Containers | 3-Compartment | Black",
+      "ar": "[150 قطعة] 8\" x 8\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | 3 أقسام | أسود",
+      "es": "[150 unidades] 8\" x 8\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 3 compartimentos | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0024",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" Microwaveable Mineral-Filled PP Hinged Food Containers | 1-Compartment | Black",
+      "ar": "[150 قطعة] 8\" x 8\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | قسم واحد | أسود",
+      "es": "[150 unidades] 8\" x 8\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 1 compartimento | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0025",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" Microwaveable Mineral-Filled PP Hinged Food Containers | 3-Compartment | Black",
+      "ar": "[150 قطعة] 9\" x 9\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | 3 أقسام | أسود",
+      "es": "[150 unidades] 9\" x 9\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 3 compartimentos | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0026",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" Microwaveable Mineral-Filled PP Hinged Food Containers | 1-Compartment | Black",
+      "ar": "[150 قطعة] 9\" x 9\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | قسم واحد | أسود",
+      "es": "[150 unidades] 9\" x 9\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 1 compartimento | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0027",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[250ct] 6\" x 6\" Microwaveable Mineral Filled PP Hinged Containers | Black",
+      "ar": "[250 قطعة] 6\" x 6\" عبوات PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | أسود",
+      "es": "[250 unidades] 6\" x 6\" Envases articulados de PP con carga mineral aptos para microondas | Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0028",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 6\" Microwaveable Mineral Filled PP Hinged Containers | White",
+      "ar": "[150 قطعة] 9\" x 6\" عبوات PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | أبيض",
+      "es": "[150 unidades] 9\" x 6\" Envases articulados de PP con carga mineral aptos para microondas | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0029",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" Microwaveable Mineral-Filled PP Hinged Food Containers | 3-Compartment | White",
+      "ar": "[150 قطعة] 8\" x 8\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | 3 أقسام | أبيض",
+      "es": "[150 unidades] 8\" x 8\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 3 compartimentos | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0030",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" Microwaveable Mineral-Filled PP Hinged Food Containers | 1-Compartment | White",
+      "ar": "[150 قطعة] 8\" x 8\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | قسم واحد | أبيض",
+      "es": "[150 unidades] 8\" x 8\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 1 compartimento | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0031",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" Microwaveable Mineral-Filled PP Hinged Food Containers | 3-Compartment | White",
+      "ar": "[150 قطعة] 9\" x 9\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | 3 أقسام | أبيض",
+      "es": "[150 unidades] 9\" x 9\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 3 compartimentos | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0032",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" Microwaveable Mineral-Filled PP Hinged Food Containers | 1-Compartment | White",
+      "ar": "[150 قطعة] 9\" x 9\" عبوات طعام PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | قسم واحد | أبيض",
+      "es": "[150 unidades] 9\" x 9\" Envases para alimentos de PP con carga mineral y tapa articulada aptos para microondas | 1 compartimento | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0033",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[250ct] 6\" x 6\" Microwaveable Mineral Filled PP Hinged Containers | White",
+      "ar": "[250 قطعة] 6\" x 6\" عبوات PP مدعمة بالمعادن بغطاء مفصلي قابلة للتسخين بالميكروويف | أبيض",
+      "es": "[250 unidades] 6\" x 6\" Envases articulados de PP con carga mineral aptos para microondas | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0034",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" x 3\" Premium PP Hinged Food Containers | 3-Compartment | Black and Clear Lid",
+      "ar": "[150 قطعة] 9\" x 9\" x 3\" عبوات طعام PP عالية الجودة بغطاء مفصلي | 3 أقسام | أسود وغطاء شفاف",
+      "es": "[150 unidades] 9\" x 9\" x 3\" Envases de alimentos PP premium con tapa articulada | 3 compartimentos | Negro con tapa transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0035",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 9\" x 9\" x 3\" Premium PP Hinged Food Containers | 1-Compartment | Black and Clear Lid",
+      "ar": "[150 قطعة] 9\" x 9\" x 3\" عبوات طعام PP عالية الجودة بغطاء مفصلي | قسم واحد | أسود وغطاء شفاف",
+      "es": "[150 unidades] 9\" x 9\" x 3\" Envases de alimentos PP premium con tapa articulada | 1 compartimento | Negro con tapa transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0036",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" x 3\" Premium PP Hinged Food Containers | 3-Compartment | Black and Clear Lid",
+      "ar": "[150 قطعة] 8\" x 8\" x 3\" عبوات طعام PP عالية الجودة بغطاء مفصلي | 3 أقسام | أسود وغطاء شفاف",
+      "es": "[150 unidades] 8\" x 8\" x 3\" Envases de alimentos PP premium con tapa articulada | 3 compartimentos | Negro con tapa transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0037",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[150ct] 8\" x 8\" x 3\" Premium PP Hinged Food Containers | 1-Compartment | Black and Clear Lid",
+      "ar": "[150 قطعة] 8\" x 8\" x 3\" عبوات طعام PP عالية الجودة بغطاء مفصلي | قسم واحد | أسود وغطاء شفاف",
+      "es": "[150 unidades] 8\" x 8\" x 3\" Envases de alimentos PP premium con tapa articulada | 1 compartimento | Negro con tapa transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0038",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[240ct] 6\" x 6\" PS Plastic Hinged Food Containers | Clear",
+      "ar": "[240 قطعة] 6\" x 6\" عبوات طعام بلاستيكية PS بغطاء مفصلي | شفاف",
+      "es": "[240 unidades] 6\" x 6\" Envases de alimentos de plástico PS con tapa articulada | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0039",
+    "category": "Hinged Food Containers MFPP",
+    "name": {
+      "en": "[240ct] 5\" x 5.5\" PS Plastic Hinged Food Containers | Clear",
+      "ar": "[240 قطعة] 5\" x 5.5\" عبوات طعام بلاستيكية PS بغطاء مفصلي | شفاف",
+      "es": "[240 unidades] 5\" x 5.5\" Envases de alimentos de plástico PS con tapa articulada | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Containers MFPP",
+      "ar": "عبوات طعام بغطاء مفصلي (MFPP)",
+      "es": "Envases de alimentos con tapa articulada MFPP"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0040",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 205HT1 9\" x 6\" x 3\" Foam Take-Out Container with Perforated Hinged Lid - 200/Case White",
+      "ar": "Dart 205HT1 9\" x 6\" x 3\" عبوة فوم للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة أبيض",
+      "es": "Dart 205HT1 9\" x 6\" x 3\" Envase de espuma para llevar con tapa articulada perforada - 200/caja Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0041",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 90HT3R 9\" x 9\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 3 Compartment White",
+      "ar": "Dart 90HT3R 9\" x 9\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة 3 أقسام أبيض",
+      "es": "Dart 90HT3R 9\" x 9\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 3 compartimentos Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0042",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 90HT1R 9\" x 9\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 1 Compartment White",
+      "ar": "Dart 90HT1R 9\" x 9\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة قسم واحد أبيض",
+      "es": "Dart 90HT1R 9\" x 9\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 1 compartimento Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0043",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 85HT1R 8\" x 8\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 1 Compartment White",
+      "ar": "Dart 85HT1R 8\" x 8\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة قسم واحد أبيض",
+      "es": "Dart 85HT1R 8\" x 8\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 1 compartimento Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0044",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 85HT3R 8\" x 8\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 3 Compartment White",
+      "ar": "Dart 85HT3R 8\" x 8\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة 3 أقسام أبيض",
+      "es": "Dart 85HT3R 8\" x 8\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 3 compartimentos Blanco"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0045",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 60HT1 6\" x 6\" x 3\" White Foam Hinged Lid Container - 500/Case",
+      "ar": "Dart 60HT1 6\" x 6\" x 3\" عبوة فوم بيضاء بغطاء مفصلي - 500/كرتونة",
+      "es": "Dart 60HT1 6\" x 6\" x 3\" Envase de espuma blanco con tapa articulada - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0046",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 90HT3R 9\" x 9\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 3 Compartment Black",
+      "ar": "Dart 90HT3R 9\" x 9\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة 3 أقسام أسود",
+      "es": "Dart 90HT3R 9\" x 9\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 3 compartimentos Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0047",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 90HT1R 9\" x 9\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 1 Compartment Black",
+      "ar": "Dart 90HT1R 9\" x 9\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة قسم واحد أسود",
+      "es": "Dart 90HT1R 9\" x 9\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 1 compartimento Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0048",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 85HT1R 8\" x 8\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 1 Compartment Black",
+      "ar": "Dart 85HT1R 8\" x 8\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة قسم واحد أسود",
+      "es": "Dart 85HT1R 8\" x 8\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 1 compartimento Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0049",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 85HT3R 8\" x 8\" x 3\" Foam Square Take-Out Container with Perforated Hinged Lid - 200/Case 3 Compartment Black",
+      "ar": "Dart 85HT3R 8\" x 8\" x 3\" عبوة فوم مربعة للتيك أواي بغطاء مفصلي مثقّب - 200/كرتونة 3 أقسام أسود",
+      "es": "Dart 85HT3R 8\" x 8\" x 3\" Envase cuadrado de espuma para llevar con tapa articulada perforada - 200/caja 3 compartimentos Negro"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "200 / Case"
+  },
+  {
+    "sku": "VT-0050",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 60HT1 6\" x 6\" x 3\" Black Foam Hinged Lid Container - 500/Case",
+      "ar": "Dart 60HT1 6\" x 6\" x 3\" عبوة فوم سوداء بغطاء مفصلي - 500/كرتونة",
+      "es": "Dart 60HT1 6\" x 6\" x 3\" Envase de espuma negro con tapa articulada - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0051",
+    "category": "Hinged Food Container Foam",
+    "name": {
+      "en": "Dart 50HT1 5\" x 5\" x 3\" White Foam Hinged Lid Container - 500/Case",
+      "ar": "Dart 50HT1 5\" x 5\" x 3\" عبوة فوم بيضاء بغطاء مفصلي - 500/كرتونة",
+      "es": "Dart 50HT1 5\" x 5\" x 3\" Envase de espuma blanco con tapa articulada - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Hinged Food Container Foam",
+      "ar": "عبوات طعام فوم بغطاء مفصلي",
+      "es": "Envases de espuma con tapa articulada"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0052",
+    "category": "Plates",
+    "name": {
+      "en": "[400ct] 10\" Mineral Filled PP Plates | 3-compartment | Round | White",
+      "ar": "[400 قطعة] 10\" أطباق PP مدعمة بالمعادن | 3 أقسام | دائري | أبيض",
+      "es": "[400 unidades] 10\" Platos de PP con carga mineral | 3 compartimentos | Redondo | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "400ct"
+  },
+  {
+    "sku": "VT-0053",
+    "category": "Plates",
+    "name": {
+      "en": "[400ct] 10\" Mineral Filled PP Plates | 1-compartment | Round | White",
+      "ar": "[400 قطعة] 10\" أطباق PP مدعمة بالمعادن | قسم واحد | دائري | أبيض",
+      "es": "[400 unidades] 10\" Platos de PP con carga mineral | 1 compartimento | Redondo | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "400ct"
+  },
+  {
+    "sku": "VT-0054",
+    "category": "Plates",
+    "name": {
+      "en": "[400ct] 9\" Mineral Filled PP Plates | 3-compartment | Round | White",
+      "ar": "[400 قطعة] 9\" أطباق PP مدعمة بالمعادن | 3 أقسام | دائري | أبيض",
+      "es": "[400 unidades] 9\" Platos de PP con carga mineral | 3 compartimentos | Redondo | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "400ct"
+  },
+  {
+    "sku": "VT-0055",
+    "category": "Plates",
+    "name": {
+      "en": "[400ct] 9\" Mineral Filled PP Plates | 1-compartment | Round | White",
+      "ar": "[400 قطعة] 9\" أطباق PP مدعمة بالمعادن | قسم واحد | دائري | أبيض",
+      "es": "[400 unidades] 9\" Platos de PP con carga mineral | 1 compartimento | Redondo | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "400ct"
+  },
+  {
+    "sku": "VT-0056",
+    "category": "Plates",
+    "name": {
+      "en": "[1000ct] 6\" Compostable Bagasse Plates | Round | Natural",
+      "ar": "[1000 قطعة] 6\" أطباق باجاس قابلة للتحويل إلى سماد | دائري | طبيعي",
+      "es": "[1000 unidades] 6\" Platos de bagazo compostables | Redondo | Natural"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "1000ct"
+  },
+  {
+    "sku": "VT-0057",
+    "category": "Plates",
+    "name": {
+      "en": "[500ct] 12.5\" x 10\" Compostable Bagasse Plates | Oval | Natural",
+      "ar": "[500 قطعة] 12.5\" x 10\" أطباق باجاس قابلة للتحويل إلى سماد | بيضاوي | طبيعي",
+      "es": "[500 unidades] 12.5\" x 10\" Platos de bagazo compostables | Ovalado | Natural"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "500ct"
+  },
+  {
+    "sku": "VT-0058",
+    "category": "Plates",
+    "name": {
+      "en": "[500ct] 8.5\" x 10\" Compostable Bagasse Plates | Oval | Natural",
+      "ar": "[500 قطعة] 8.5\" x 10\" أطباق باجاس قابلة للتحويل إلى سماد | بيضاوي | طبيعي",
+      "es": "[500 unidades] 8.5\" x 10\" Platos de bagazo compostables | Ovalado | Natural"
+    },
+    "categoryLabel": {
+      "en": "Plates",
+      "ar": "أطباق",
+      "es": "Platos"
+    },
+    "pack": "500ct"
+  },
+  {
+    "sku": "VT-0059",
+    "category": "Salad Bowl",
+    "name": {
+      "en": "[150ct] 16oz PET Salad Bowl with Lid | Clear",
+      "ar": "[150 قطعة] 16 أونصة وعاء سلطة PET مع غطاء | شفاف",
+      "es": "[150 unidades] 16 oz Ensaladera PET con tapa | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Salad Bowl",
+      "ar": "أوعية سلطة",
+      "es": "Ensaladeras"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0060",
+    "category": "Salad Bowl",
+    "name": {
+      "en": "[150ct] 24oz PET Salad Bowl with Lid | Clear",
+      "ar": "[150 قطعة] 24 أونصة وعاء سلطة PET مع غطاء | شفاف",
+      "es": "[150 unidades] 24 oz Ensaladera PET con tapa | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Salad Bowl",
+      "ar": "أوعية سلطة",
+      "es": "Ensaladeras"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0061",
+    "category": "Salad Bowl",
+    "name": {
+      "en": "[150ct] 32oz PET Salad Bowl with Lid | Clear",
+      "ar": "[150 قطعة] 32 أونصة وعاء سلطة PET مع غطاء | شفاف",
+      "es": "[150 unidades] 32 oz Ensaladera PET con tapa | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Salad Bowl",
+      "ar": "أوعية سلطة",
+      "es": "Ensaladeras"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0062",
+    "category": "Round Takeout Containers",
+    "name": {
+      "en": "[150ct] 16 oz PP Plastic Microwaveable Takeout Containers & Lids | Round | Black",
+      "ar": "[150 قطعة] 16 أونصة عبوات تيك أواي بلاستيكية PP قابلة للميكروويف مع أغطية | دائري | أسود",
+      "es": "[150 unidades] 16 oz Envases para llevar de plástico PP aptos para microondas con tapas | Redondo | Negro"
+    },
+    "categoryLabel": {
+      "en": "Round Takeout Containers",
+      "ar": "عبوات طعام دائرية للتيك أواي",
+      "es": "Envases redondos para llevar"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0063",
+    "category": "Round Takeout Containers",
+    "name": {
+      "en": "[150ct] 24 oz PP Plastic Microwaveable Takeout Containers & Lids | Round | Black",
+      "ar": "[150 قطعة] 24 أونصة عبوات تيك أواي بلاستيكية PP قابلة للميكروويف مع أغطية | دائري | أسود",
+      "es": "[150 unidades] 24 oz Envases para llevar de plástico PP aptos para microondas con tapas | Redondo | Negro"
+    },
+    "categoryLabel": {
+      "en": "Round Takeout Containers",
+      "ar": "عبوات طعام دائرية للتيك أواي",
+      "es": "Envases redondos para llevar"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0064",
+    "category": "Round Takeout Containers",
+    "name": {
+      "en": "[150ct] 32 oz PP Plastic Microwaveable Takeout Containers & Lids | Round | Black",
+      "ar": "[150 قطعة] 32 أونصة عبوات تيك أواي بلاستيكية PP قابلة للميكروويف مع أغطية | دائري | أسود",
+      "es": "[150 unidades] 32 oz Envases para llevar de plástico PP aptos para microondas con tapas | Redondo | Negro"
+    },
+    "categoryLabel": {
+      "en": "Round Takeout Containers",
+      "ar": "عبوات طعام دائرية للتيك أواي",
+      "es": "Envases redondos para llevar"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0065",
+    "category": "Round Takeout Containers",
+    "name": {
+      "en": "[150ct] 48 oz PP Plastic Microwaveable Takeout Containers & Lids | Round | Black",
+      "ar": "[150 قطعة] 48 أونصة عبوات تيك أواي بلاستيكية PP قابلة للميكروويف مع أغطية | دائري | أسود",
+      "es": "[150 unidades] 48 oz Envases para llevar de plástico PP aptos para microondas con tapas | Redondo | Negro"
+    },
+    "categoryLabel": {
+      "en": "Round Takeout Containers",
+      "ar": "عبوات طعام دائرية للتيك أواي",
+      "es": "Envases redondos para llevar"
+    },
+    "pack": "150ct"
+  },
+  {
+    "sku": "VT-0066",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 9 oz PET Cold Cups | 92mm | Clear",
+      "ar": "[1,000 قطعة] 9 أونصة أكواب PET للمشروبات الباردة | 92 مم | شفاف",
+      "es": "[1,000 unidades] 9 oz Vasos PET para bebidas frías | 92 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0067",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 12 oz PET Cold Cups | 98mm | Clear",
+      "ar": "[1,000 قطعة] 12 أونصة أكواب PET للمشروبات الباردة | 98 مم | شفاف",
+      "es": "[1,000 unidades] 12 oz Vasos PET para bebidas frías | 98 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0068",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 16 oz PET Cold Cups | 98mm | Clear",
+      "ar": "[1,000 قطعة] 16 أونصة أكواب PET للمشروبات الباردة | 98 مم | شفاف",
+      "es": "[1,000 unidades] 16 oz Vasos PET para bebidas frías | 98 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0069",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[600 ct] 20 oz PET Cold Cups | 98mm | Clear",
+      "ar": "[600 قطعة] 20 أونصة أكواب PET للمشروبات الباردة | 98 مم | شفاف",
+      "es": "[600 unidades] 20 oz Vasos PET para bebidas frías | 98 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "600 ct"
+  },
+  {
+    "sku": "VT-0070",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[600 ct] 24 oz PET Cold Cups | 98mm | Clear",
+      "ar": "[600 قطعة] 24 أونصة أكواب PET للمشروبات الباردة | 98 مم | شفاف",
+      "es": "[600 unidades] 24 oz Vasos PET para bebidas frías | 98 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "600 ct"
+  },
+  {
+    "sku": "VT-0071",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[300 ct] 32 oz PET Cold Cups | 107mm | Clear",
+      "ar": "[300 قطعة] 32 أونصة أكواب PET للمشروبات الباردة | 107 مم | شفاف",
+      "es": "[300 unidades] 32 oz Vasos PET para bebidas frías | 107 mm | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "300 ct"
+  },
+  {
+    "sku": "VT-0072",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[500 ct] 24oz Tall Premium PP Cups | 90 mm | White frosted",
+      "ar": "[500 قطعة] 24 أونصة أكواب PP طويلة عالية الجودة | 90 مم | أبيض مطفي",
+      "es": "[500 unidades] 24 oz Vasos altos de PP premium | 90 mm | Blanco esmerilado"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0073",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 98mm PET Flat Lids | Clear | For 12-24 oz PET Cups",
+      "ar": "[1,000 قطعة] 98 مم أغطية PET مسطحة | شفاف | لأكواب PET سعة 12–24 أونصة",
+      "es": "[1,000 unidades] 98 mm Tapas planas PET | Transparente | Para vasos PET de 12–24 oz"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0074",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 98mm PET Dome Lids with 1\" Hole | Clear | For 12-24 oz PET Cups",
+      "ar": "[1,000 قطعة] 98 مم أغطية PET مقببة بفتحة 1\" | شفاف | لأكواب PET سعة 12–24 أونصة",
+      "es": "[1,000 unidades] 98 mm Tapas domo PET con abertura de 1\" | Transparente | Para vasos PET de 12–24 oz"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0075",
+    "category": "Plastic Cups & Lids",
+    "name": {
+      "en": "[1,000 ct] 90mm PP Plastic Sipper Dome Lids | White | For Tall Premium PP Cups",
+      "ar": "[1,000 قطعة] 90 مم أغطية مقببة بلاستيكية PP للشرب | أبيض | للأكواب الطويلة PP عالية الجودة",
+      "es": "[1,000 unidades] 90 mm Tapas domo de plástico PP con boquilla | Blanco | Para vasos altos de PP premium"
+    },
+    "categoryLabel": {
+      "en": "Plastic Cups & Lids",
+      "ar": "أكواب وأغطية بلاستيكية",
+      "es": "Vasos y tapas de plástico"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0076",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "8 oz. Tall White Poly Paper Hot Cup - 1,000/Case",
+      "ar": "8 أونصة كوب ورقي طويل أبيض مطلي بالبولي للمشروبات الساخنة - 1,000/كرتونة",
+      "es": "8 oz Vaso alto blanco de papel revestido de poli para bebidas calientes - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0077",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "12 oz. White Poly Paper Hot Cup - 1,000/Case",
+      "ar": "12 أونصة كوب ورقي أبيض مطلي بالبولي للمشروبات الساخنة - 1,000/كرتونة",
+      "es": "12 oz Vaso blanco de papel revestido de poli para bebidas calientes - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0078",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "16 oz. White Poly Paper Hot Cup - 1,000/Case",
+      "ar": "16 أونصة كوب ورقي أبيض مطلي بالبولي للمشروبات الساخنة - 1,000/كرتونة",
+      "es": "16 oz Vaso blanco de papel revestido de poli para bebidas calientes - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0079",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "20 oz. White Poly Paper Hot Cup - 600/Case",
+      "ar": "20 أونصة كوب ورقي أبيض مطلي بالبولي للمشروبات الساخنة - 600/كرتونة",
+      "es": "20 oz Vaso blanco de papel revestido de poli para bebidas calientes - 600/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "600 / Case"
+  },
+  {
+    "sku": "VT-0080",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "24 oz. Single Wall White Poly Paper Hot Cup - 500/Case",
+      "ar": "24 أونصة كوب ورقي أبيض أحادي الجدار مطلي بالبولي للمشروبات الساخنة - 500/كرتونة",
+      "es": "24 oz Vaso blanco de papel revestido de poli de pared simple para bebidas calientes - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0081",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "White Hot Paper Cup Travel Lid for 10-24 oz. Standard Cups and 8 oz. Squat Cups - 1,000/Case",
+      "ar": "غطاء أبيض للسفر لأكواب ورقية ساخنة سعة 10-24 أونصة أكواب قياسية و 8 أونصة أكواب قصيرة - 1,000/كرتونة",
+      "es": "Tapa blanca de viaje para vasos de papel calientes de 10-24 oz vasos estándar y 8 oz vasos bajos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0082",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "Black Hot Paper Cup Travel Lid for 10-24 oz. Standard Cups and 8 oz. Squat Cups - 1,000/Case",
+      "ar": "غطاء أسود للسفر لأكواب ورقية ساخنة سعة 10-24 أونصة أكواب قياسية و 8 أونصة أكواب قصيرة - 1,000/كرتونة",
+      "es": "Tapa negra de viaje para vasos de papel calientes de 10-24 oz vasos estándar y 8 oz vasos bajos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0083",
+    "category": "Hot Paper Cups, Sleeves and Lids",
+    "name": {
+      "en": "10-20 oz. Kraft Coffee Cup Sleeve - 1,200/Case",
+      "ar": "10-20 أونصة كم كرافت لكوب القهوة - 1,200/كرتونة",
+      "es": "10-20 oz Funda kraft para vaso de café - 1,200/caja"
+    },
+    "categoryLabel": {
+      "en": "Hot Paper Cups, Sleeves and Lids",
+      "ar": "أكواب ورقية ساخنة وأكمام وأغطية",
+      "es": "Vasos de papel para bebidas calientes, fundas y tapas"
+    },
+    "pack": "1,200 / Case"
+  },
+  {
+    "sku": "VT-0084",
+    "category": "Cup Carrier",
+    "name": {
+      "en": "4-Cup Molded Fiber Drink Carrier - 300/Case",
+      "ar": "حامل 4 أكواب من الألياف المشكلة - 300/كرتونة",
+      "es": "Portavasos de fibra moldeada para 4 vasos - 300/caja"
+    },
+    "categoryLabel": {
+      "en": "Cup Carrier",
+      "ar": "حوامل أكواب",
+      "es": "Portavasos"
+    },
+    "pack": "300 / Case"
+  },
+  {
+    "sku": "VT-0085",
+    "category": "Foam Cups",
+    "name": {
+      "en": "Dart 12 oz. White Customizable Foam Cup - 1,000/Case",
+      "ar": "Dart 12 أونصة كوب فوم أبيض قابل للتخصيص - 1,000/كرتونة",
+      "es": "Dart 12 oz Vaso de espuma blanco personalizable - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Cups",
+      "ar": "أكواب فوم",
+      "es": "Vasos de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0086",
+    "category": "Foam Cups",
+    "name": {
+      "en": "Dart 16 oz. White Customizable Foam Cup - 1,000/Case",
+      "ar": "Dart 16 أونصة كوب فوم أبيض قابل للتخصيص - 1,000/كرتونة",
+      "es": "Dart 16 oz Vaso de espuma blanco personalizable - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Cups",
+      "ar": "أكواب فوم",
+      "es": "Vasos de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0087",
+    "category": "Foam Cups",
+    "name": {
+      "en": "Dart 20 oz. White Customizable Foam Cup - 500/Case",
+      "ar": "Dart 20 أونصة كوب فوم أبيض قابل للتخصيص - 500/كرتونة",
+      "es": "Dart 20 oz Vaso de espuma blanco personalizable - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Cups",
+      "ar": "أكواب فوم",
+      "es": "Vasos de espuma"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0088",
+    "category": "Foam Cups",
+    "name": {
+      "en": "Dart 24 oz. White Customizable Foam Cup - 500/Case",
+      "ar": "Dart 24 أونصة كوب فوم أبيض قابل للتخصيص - 500/كرتونة",
+      "es": "Dart 24 oz Vaso de espuma blanco personalizable - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Cups",
+      "ar": "أكواب فوم",
+      "es": "Vasos de espuma"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0089",
+    "category": "Foam Cups",
+    "name": {
+      "en": "Dart 32 oz. White Customizable Foam Travel Cup - 400/Case",
+      "ar": "Dart 32 أونصة كوب فوم أبيض للسفر قابل للتخصيص - 400/كرتونة",
+      "es": "Dart 32 oz Vaso de viaje de espuma blanco personalizable - 400/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Cups",
+      "ar": "أكواب فوم",
+      "es": "Vasos de espuma"
+    },
+    "pack": "400 / Case"
+  },
+  {
+    "sku": "VT-0090",
+    "category": "Straws",
+    "name": {
+      "en": "[1,2000ct] 7.8\" Paper Wrapped Jumbo Straws | Clear",
+      "ar": "[1,2000 قطعة] 7.8\" شفاطات جامبو مغلفة بالورق | شفاف",
+      "es": "[1,2000 unidades] 7.8\" Pajillas jumbo envueltas en papel | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Straws",
+      "ar": "شفاطات",
+      "es": "Pajillas"
+    },
+    "pack": "1,2000ct"
+  },
+  {
+    "sku": "VT-0091",
+    "category": "Straws",
+    "name": {
+      "en": "[2,000ct] 10.25\" Giant Paper Wrapped Straw | Black",
+      "ar": "[2,000 قطعة] 10.25\" شفاط عملاق مغلف بالورق | أسود",
+      "es": "[2,000 unidades] 10.25\" Pajilla gigante envuelta en papel | Negro"
+    },
+    "categoryLabel": {
+      "en": "Straws",
+      "ar": "شفاطات",
+      "es": "Pajillas"
+    },
+    "pack": "2,000ct"
+  },
+  {
+    "sku": "VT-0092",
+    "category": "Straws",
+    "name": {
+      "en": "9\" Neon Extra Wide Pointed Wrapped Boba Straw - 1,600/Case",
+      "ar": "9\" شفاط بوبا نيون عريض جدًا مدبب ومغلف - 1,600/كرتونة",
+      "es": "9\" Pajilla de boba neón extra ancha, puntiaguda y envuelta - 1,600/caja"
+    },
+    "categoryLabel": {
+      "en": "Straws",
+      "ar": "شفاطات",
+      "es": "Pajillas"
+    },
+    "pack": "1,600 / Case"
+  },
+  {
+    "sku": "VT-0093",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 6SJ12 6 oz. White Customizable Foam Food Container - 1,000/Case",
+      "ar": "Dart 6SJ12 6 أونصة عبوة طعام فوم بيضاء قابلة للتخصيص - 1,000/كرتونة",
+      "es": "Dart 6SJ12 6 oz Envase de espuma blanco personalizable para alimentos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0094",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 4J6 4 oz. White Customizable Foam Food Container - 1,000/Case",
+      "ar": "Dart 4J6 4 أونصة عبوة طعام فوم بيضاء قابلة للتخصيص - 1,000/كرتونة",
+      "es": "Dart 4J6 4 oz Envase de espuma blanco personalizable para alimentos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0095",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 8SJ12 8 oz. Squat White Customizable Foam Food Container - 1,000/Case",
+      "ar": "Dart 8SJ12 8 أونصة عبوة طعام فوم بيضاء قصيرة قابلة للتخصيص - 1,000/كرتونة",
+      "es": "Dart 8SJ12 8 oz Envase de espuma blanco bajo personalizable para alimentos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0096",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 12SJ20 12 oz. White Customizable Foam Food Container - 500/Case",
+      "ar": "Dart 12SJ20 12 أونصة عبوة طعام فوم بيضاء قابلة للتخصيص - 500/كرتونة",
+      "es": "Dart 12SJ20 12 oz Envase de espuma blanco personalizable para alimentos - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0097",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 3.5, 4, and 6 oz. White Vented Lid - 1,000/Case",
+      "ar": "Dart 3.5, 4, و 6 أونصة غطاء أبيض بفتحات تهوية - 1,000/كرتونة",
+      "es": "Dart 3.5, 4, y 6 oz Tapa blanca ventilada - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0098",
+    "category": "Foam Bowls",
+    "name": {
+      "en": "Dart 6, 8, 12, and 14 oz. White Vented Lid - 1,000/Case",
+      "ar": "Dart 6, 8, 12, و 14 أونصة غطاء أبيض بفتحات تهوية - 1,000/كرتونة",
+      "es": "Dart 6, 8, 12, y 14 oz Tapa blanca ventilada - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Foam Bowls",
+      "ar": "أوعية فوم",
+      "es": "Recipientes de espuma"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0099",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Nitrile Gloves | Small | Black",
+      "ar": "[1,000 قطعة] قفازات نيتريل خالية من البودرة | صغير | أسود",
+      "es": "[1,000 unidades] Guantes de nitrilo sin polvo | Pequeño | Negro"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0100",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Nitrile Gloves | Medium | Black",
+      "ar": "[1,000 قطعة] قفازات نيتريل خالية من البودرة | متوسط | أسود",
+      "es": "[1,000 unidades] Guantes de nitrilo sin polvo | Mediano | Negro"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0101",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Nitrile Gloves | Large | Black",
+      "ar": "[1,000 قطعة] قفازات نيتريل خالية من البودرة | كبير | أسود",
+      "es": "[1,000 unidades] Guantes de nitrilo sin polvo | Grande | Negro"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0102",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Nitrile Gloves | X-Large | Black",
+      "ar": "[1,000 قطعة] قفازات نيتريل خالية من البودرة | كبير جدًا | أسود",
+      "es": "[1,000 unidades] Guantes de nitrilo sin polvo | Extra grande | Negro"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0103",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Vinyl Gloves | Small | Clear",
+      "ar": "[1,000 قطعة] قفازات فينيل خالية من البودرة | صغير | شفاف",
+      "es": "[1,000 unidades] Guantes de vinilo sin polvo | Pequeño | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0104",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Vinyl Gloves | Medium | Clear",
+      "ar": "[1,000 قطعة] قفازات فينيل خالية من البودرة | متوسط | شفاف",
+      "es": "[1,000 unidades] Guantes de vinilo sin polvo | Mediano | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0105",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Vinyl Gloves | Large | Clear",
+      "ar": "[1,000 قطعة] قفازات فينيل خالية من البودرة | كبير | شفاف",
+      "es": "[1,000 unidades] Guantes de vinilo sin polvo | Grande | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0106",
+    "category": "Gloves",
+    "name": {
+      "en": "[1,000ct] Powder-Free Vinyl Gloves | X-Large | Clear",
+      "ar": "[1,000 قطعة] قفازات فينيل خالية من البودرة | كبير جدًا | شفاف",
+      "es": "[1,000 unidades] Guantes de vinilo sin polvo | Extra grande | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "1,000ct"
+  },
+  {
+    "sku": "VT-0107",
+    "category": "Gloves",
+    "name": {
+      "en": "1.8 Mil Thick Disposable Foodservice TPE Gloves - Large - 5,000/Case",
+      "ar": "قفازات TPE للاستعمال مرة واحدة لخدمات الطعام بسماكة 1.8 مل - كبير - 5,000/كرتونة",
+      "es": "Guantes desechables TPE para alimentos de 1.8 mil de grosor - Grande - 5,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "5,000 / Case"
+  },
+  {
+    "sku": "VT-0108",
+    "category": "Gloves",
+    "name": {
+      "en": "Disposable 1 Mil Thick Poly Gloves - Large for Food Service - 5000/case",
+      "ar": "قفازات بولي للاستعمال مرة واحدة بسماكة 1 مل - كبير لخدمات الطعام - 5000/كرتونة",
+      "es": "Guantes desechables de polietileno de 1 mil de grosor - Grande para servicio de alimentos - 5000/caja"
+    },
+    "categoryLabel": {
+      "en": "Gloves",
+      "ar": "قفازات",
+      "es": "Guantes"
+    },
+    "pack": "5000 / case"
+  },
+  {
+    "sku": "VT-0109",
+    "category": "Stretch Wrap",
+    "name": {
+      "en": "Foodservice Film with Serrated Cutter 12\" x 2000'",
+      "ar": "غلاف بلاستيكي لخدمات الطعام مع قاطع مسنن 12\" x 2000'",
+      "es": "Película para alimentos con cortador dentado 12\" x 2000'"
+    },
+    "categoryLabel": {
+      "en": "Stretch Wrap",
+      "ar": "أغلفة بلاستيكية",
+      "es": "Película plástica"
+    },
+    "pack": ""
+  },
+  {
+    "sku": "VT-0110",
+    "category": "Stretch Wrap",
+    "name": {
+      "en": "Foodservice Film with Serrated Cutter 18\" x 2000'",
+      "ar": "غلاف بلاستيكي لخدمات الطعام مع قاطع مسنن 18\" x 2000'",
+      "es": "Película para alimentos con cortador dentado 18\" x 2000'"
+    },
+    "categoryLabel": {
+      "en": "Stretch Wrap",
+      "ar": "أغلفة بلاستيكية",
+      "es": "Película plástica"
+    },
+    "pack": ""
+  },
+  {
+    "sku": "VT-0111",
+    "category": "Stretch Wrap",
+    "name": {
+      "en": "Foodservice Film with Serrated Cutter 24\" x 2000'",
+      "ar": "غلاف بلاستيكي لخدمات الطعام مع قاطع مسنن 24\" x 2000'",
+      "es": "Película para alimentos con cortador dentado 24\" x 2000'"
+    },
+    "categoryLabel": {
+      "en": "Stretch Wrap",
+      "ar": "أغلفة بلاستيكية",
+      "es": "Película plástica"
+    },
+    "pack": ""
+  },
+  {
+    "sku": "VT-0112",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[1ct] 18\" x 1000' Aluminum Foil Roll Heavy Duty",
+      "ar": "[1 قطعة] 18\" x 1000' لفة ورق ألومنيوم عالية المتانة",
+      "es": "[1 unidades] 18\" x 1000' Rollo de papel de aluminio resistente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "1ct"
+  },
+  {
+    "sku": "VT-0113",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[1ct] 18\" x 500' Aluminum Foil Roll Heavy Duty",
+      "ar": "[1 قطعة] 18\" x 500' لفة ورق ألومنيوم عالية المتانة",
+      "es": "[1 unidades] 18\" x 500' Rollo de papel de aluminio resistente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "1ct"
+  },
+  {
+    "sku": "VT-0114",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[1ct] 18\" x 500' Aluminum Foil Roll Extra Heavy Duty",
+      "ar": "[1 قطعة] 18\" x 500' لفة ورق ألومنيوم فائقة المتانة",
+      "es": "[1 unidades] 18\" x 500' Rollo de papel de aluminio extrarresistente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "1ct"
+  },
+  {
+    "sku": "VT-0115",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[1ct] 12\" x 500' Aluminum Foil Roll Regular Duty",
+      "ar": "[1 قطعة] 12\" x 500' لفة ورق ألومنيوم عادية المتانة",
+      "es": "[1 unidades] 12\" x 500' Rollo de papel de aluminio de resistencia normal"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "1ct"
+  },
+  {
+    "sku": "VT-0116",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[1ct] 24\" x 500' Aluminum Foil Roll Heavy Duty",
+      "ar": "[1 قطعة] 24\" x 500' لفة ورق ألومنيوم عالية المتانة",
+      "es": "[1 unidades] 24\" x 500' Rollo de papel de aluminio resistente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "1ct"
+  },
+  {
+    "sku": "VT-0117",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 7\" Standard Weight Aluminum Foil Pans | Round",
+      "ar": "[500 قطعة] 7\" صواني ورق ألومنيوم متوسطة السماكة | دائري",
+      "es": "[500 unidades] 7\" Bandejas de papel de aluminio de grosor estándar | Redondo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0118",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 8\" Standard Weight Aluminum Foil Pans | Round",
+      "ar": "[500 قطعة] 8\" صواني ورق ألومنيوم متوسطة السماكة | دائري",
+      "es": "[500 unidades] 8\" Bandejas de papel de aluminio de grosor estándar | Redondo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0119",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 9\" Standard Weight Aluminum Foil Pans | Round",
+      "ar": "[500 قطعة] 9\" صواني ورق ألومنيوم متوسطة السماكة | دائري",
+      "es": "[500 unidades] 9\" Bandejas de papel de aluminio de grosor estándar | Redondo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0120",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 7\" OPS Dome Lids for Foil Pans | Round | Clear",
+      "ar": "[500 قطعة] 7\" أغطية OPS مقببة لصواني الألومنيوم | دائري | شفاف",
+      "es": "[500 unidades] 7\" Tapas domo OPS para bandejas de aluminio | Redondo | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0121",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 8\" OPS Dome Lids for Foil Pans | Round | Clear",
+      "ar": "[500 قطعة] 8\" أغطية OPS مقببة لصواني الألومنيوم | دائري | شفاف",
+      "es": "[500 unidades] 8\" Tapas domo OPS para bandejas de aluminio | Redondo | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0122",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[500 ct] 9\" OPS Dome Lids for Foil Pans | Round | Clear",
+      "ar": "[500 قطعة] 9\" أغطية OPS مقببة لصواني الألومنيوم | دائري | شفاف",
+      "es": "[500 unidades] 9\" Tapas domo OPS para bandejas de aluminio | Redondo | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "500 ct"
+  },
+  {
+    "sku": "VT-0123",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[50 ct] Full Size Foil Steam Table Pan 2.91\" Depth | Deep",
+      "ar": "[50 قطعة] صينية ألومنيوم لطاولة البخار بالحجم الكامل 2.91\" عمق | عميق",
+      "es": "[50 unidades] Bandeja de aluminio de mesa de vapor tamaño completo 2.91\" Profundidad | Profundo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "50 ct"
+  },
+  {
+    "sku": "VT-0124",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[100 ct] Half Size Foil Steam Table Pan 2.48\" Depth | Deep",
+      "ar": "[100 قطعة] صينية ألومنيوم لطاولة البخار بنصف الحجم 2.48\" عمق | عميق",
+      "es": "[100 unidades] Bandeja de aluminio de mesa de vapor tamaño medio 2.48\" Profundidad | Profundo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0125",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[100 ct] Half Size Foil Steam Table Pan 1.65\" Depth | Shallow",
+      "ar": "[100 قطعة] صينية ألومنيوم لطاولة البخار بنصف الحجم 1.65\" عمق | ضحل",
+      "es": "[100 unidades] Bandeja de aluminio de mesa de vapor tamaño medio 1.65\" Profundidad | Poco profundo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0126",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[100 ct] Half Size Foil Steam Table Pan Lid",
+      "ar": "[100 قطعة] غطاء صينية ألومنيوم لطاولة البخار بنصف الحجم",
+      "es": "[100 unidades] Tapa para bandeja de aluminio de mesa de vapor tamaño medio"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0127",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[50 ct] Full Size Foil Steam Table Pan Lid",
+      "ar": "[50 قطعة] غطاء صينية ألومنيوم لطاولة البخار بالحجم الكامل",
+      "es": "[50 unidades] Tapa para bandeja de aluminio de mesa de vapor tamaño completo"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "50 ct"
+  },
+  {
+    "sku": "VT-0128",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "[3,000 Sheets] 9\" x 10.75\" Food Service Pop-up Aluminum Foil Sheets",
+      "ar": "[3,000 ورقة] 9\" x 10.75\" صفائح ألومنيوم للسحب الفردي لخدمات الطعام",
+      "es": "[3,000 hojas] 9\" x 10.75\" Hojas de aluminio de extracción individual para servicio de alimentos"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": "3,000 Sheets"
+  },
+  {
+    "sku": "VT-0129",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "12\" x 10.75\" Food Service Pop-up Aluminum Foil Sheets",
+      "ar": "12\" x 10.75\" صفائح ألومنيوم للسحب الفردي لخدمات الطعام",
+      "es": "12\" x 10.75\" Hojas de aluminio de extracción individual para servicio de alimentos"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": ""
+  },
+  {
+    "sku": "VT-0130",
+    "category": "Aluminum Foil Products",
+    "name": {
+      "en": "10 3/4\" x 14\" Insulated Foil Sandwich Wrap Sheets",
+      "ar": "10 3/4\" x 14\" صفائح ألومنيوم عازلة لتغليف الساندويتشات",
+      "es": "10 3/4\" x 14\" Hojas aislantes de aluminio para envolver sándwiches"
+    },
+    "categoryLabel": {
+      "en": "Aluminum Foil Products",
+      "ar": "منتجات ورق الألومنيوم",
+      "es": "Productos de papel de aluminio"
+    },
+    "pack": ""
+  },
+  {
+    "sku": "VT-0131",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 1 oz PP Plastic Portion Cups | Clear",
+      "ar": "[2,500 قطعة] 1 أونصة أكواب حصص بلاستيكية PP | شفاف",
+      "es": "[2,500 unidades] 1 oz Vasos para porciones de plástico PP | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0132",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 1.5 oz PP Plastic Portion Cups | Clear",
+      "ar": "[2,500 قطعة] 1.5 أونصة أكواب حصص بلاستيكية PP | شفاف",
+      "es": "[2,500 unidades] 1.5 oz Vasos para porciones de plástico PP | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0133",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 2 oz PP Plastic Portion Cups | Clear",
+      "ar": "[2,500 قطعة] 2 أونصة أكواب حصص بلاستيكية PP | شفاف",
+      "es": "[2,500 unidades] 2 oz Vasos para porciones de plástico PP | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0134",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 3.25 oz PP Plastic Portion Cups | Clear",
+      "ar": "[2,500 قطعة] 3.25 أونصة أكواب حصص بلاستيكية PP | شفاف",
+      "es": "[2,500 unidades] 3.25 oz Vasos para porciones de plástico PP | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0135",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 4 oz PP Plastic Portion Cups | Clear",
+      "ar": "[2,500 قطعة] 4 أونصة أكواب حصص بلاستيكية PP | شفاف",
+      "es": "[2,500 unidades] 4 oz Vasos para porciones de plástico PP | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0136",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 1 oz PP Plastic Portion Cups | Black",
+      "ar": "[2,500 قطعة] 1 أونصة أكواب حصص بلاستيكية PP | أسود",
+      "es": "[2,500 unidades] 1 oz Vasos para porciones de plástico PP | Negro"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0137",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 2 oz PP Plastic Portion Cups | Black",
+      "ar": "[2,500 قطعة] 2 أونصة أكواب حصص بلاستيكية PP | أسود",
+      "es": "[2,500 unidades] 2 oz Vasos para porciones de plástico PP | Negro"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0138",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 3.25 oz PP Plastic Portion Cups | Black",
+      "ar": "[2,500 قطعة] 3.25 أونصة أكواب حصص بلاستيكية PP | أسود",
+      "es": "[2,500 unidades] 3.25 oz Vasos para porciones de plástico PP | Negro"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0139",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 4 oz PP Plastic Portion Cups | Black",
+      "ar": "[2,500 قطعة] 4 أونصة أكواب حصص بلاستيكية PP | أسود",
+      "es": "[2,500 unidades] 4 oz Vasos para porciones de plástico PP | Negro"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0140",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 1 oz PET Plastic Portion Cup Lids | Clear",
+      "ar": "[2,500 قطعة] 1 أونصة أغطية أكواب حصص بلاستيكية PET | شفاف",
+      "es": "[2,500 unidades] 1 oz Tapas para vasos de porciones de plástico PET | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0141",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 1.5 oz PET Plastic Portion Cup Lids | Clear",
+      "ar": "[2,500 قطعة] 1.5 أونصة أغطية أكواب حصص بلاستيكية PET | شفاف",
+      "es": "[2,500 unidades] 1.5 oz Tapas para vasos de porciones de plástico PET | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0142",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 2 oz PET Plastic Portion Cup Lids | Clear",
+      "ar": "[2,500 قطعة] 2 أونصة أغطية أكواب حصص بلاستيكية PET | شفاف",
+      "es": "[2,500 unidades] 2 oz Tapas para vasos de porciones de plástico PET | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0143",
+    "category": "Portion Cups",
+    "name": {
+      "en": "[2,500ct] 3.25-5 oz PET Plastic Portion Cup Lids | Clear",
+      "ar": "[2,500 قطعة] 3.25-5 أونصة أغطية أكواب حصص بلاستيكية PET | شفاف",
+      "es": "[2,500 unidades] 3.25-5 oz Tapas para vasos de porciones de plástico PET | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Portion Cups",
+      "ar": "أكواب صلصات وحصص",
+      "es": "Vasos para porciones"
+    },
+    "pack": "2,500ct"
+  },
+  {
+    "sku": "VT-0144",
+    "category": "Bags",
+    "name": {
+      "en": "[1,000 ct] 1/6 Size White \"Thank You\" Standard-Duty PS T-Shirt Bags | 0.47 Mil",
+      "ar": "[1,000 قطعة] 1/6 أكياس تي شيرت PS بيضاء عادية مطبوعة \"Thank You\" بمقاس | 0.47 مل",
+      "es": "[1,000 unidades] 1/6 Bolsas tipo camiseta PS blancas de resistencia estándar con \"Thank You\", tamaño | 0.47 mil"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "1,000 ct"
+  },
+  {
+    "sku": "VT-0145",
+    "category": "Bags",
+    "name": {
+      "en": "[250ct] 10\" x 6.7\" x 12\" Kraft Paper Customizable Shopping Bags with Handles | Natural",
+      "ar": "[250 قطعة] 10\" x 6.7\" x 12\" أكياس تسوق ورق كرافت قابلة للتخصيص بمقابض | طبيعي",
+      "es": "[250 unidades] 10\" x 6.7\" x 12\" Bolsas de compra de papel kraft personalizables con asas | Natural"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0146",
+    "category": "Bags",
+    "name": {
+      "en": "[250ct] 13\" x 7\" x 13\" Kraft Paper Customizable Shopping Bags with Handles | Natural",
+      "ar": "[250 قطعة] 13\" x 7\" x 13\" أكياس تسوق ورق كرافت قابلة للتخصيص بمقابض | طبيعي",
+      "es": "[250 unidades] 13\" x 7\" x 13\" Bolsas de compra de papel kraft personalizables con asas | Natural"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0147",
+    "category": "Bags",
+    "name": {
+      "en": "[250ct] 10\" x 5\" x 13\" Kraft Paper Customizable Shopping Bags with Handles | Natural",
+      "ar": "[250 قطعة] 10\" x 5\" x 13\" أكياس تسوق ورق كرافت قابلة للتخصيص بمقابض | طبيعي",
+      "es": "[250 unidades] 10\" x 5\" x 13\" Bolsas de compra de papel kraft personalizables con asas | Natural"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0148",
+    "category": "Bags",
+    "name": {
+      "en": "[250ct] 13\" x 7\" x 17\" Kraft Paper Customizable Shopping Bags with Handles | Natural",
+      "ar": "[250 قطعة] 13\" x 7\" x 17\" أكياس تسوق ورق كرافت قابلة للتخصيص بمقابض | طبيعي",
+      "es": "[250 unidades] 13\" x 7\" x 17\" Bolsas de compra de papel kraft personalizables con asas | Natural"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "250ct"
+  },
+  {
+    "sku": "VT-0149",
+    "category": "Bags",
+    "name": {
+      "en": "2 lb. Kraft Paper Bag - 500/Bundle",
+      "ar": "2 رطل كيس ورق كرافت - 500/ربطة",
+      "es": "2 lb Bolsa de papel kraft - 500/paquete"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "500 / Bundle"
+  },
+  {
+    "sku": "VT-0150",
+    "category": "Bags",
+    "name": {
+      "en": "4 lb. White Paper Bag - 500/Bundle",
+      "ar": "4 رطل كيس ورق أبيض - 500/ربطة",
+      "es": "4 lb Bolsa de papel blanco - 500/paquete"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "500 / Bundle"
+  },
+  {
+    "sku": "VT-0151",
+    "category": "Bags",
+    "name": {
+      "en": "6 lb. White Paper Bag - 500/Bundle",
+      "ar": "6 رطل كيس ورق أبيض - 500/ربطة",
+      "es": "6 lb Bolsa de papel blanco - 500/paquete"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "500 / Bundle"
+  },
+  {
+    "sku": "VT-0152",
+    "category": "Bags",
+    "name": {
+      "en": "8 lb. White Paper Bag - 500/Bundle",
+      "ar": "8 رطل كيس ورق أبيض - 500/ربطة",
+      "es": "8 lb Bolsa de papel blanco - 500/paquete"
+    },
+    "categoryLabel": {
+      "en": "Bags",
+      "ar": "أكياس",
+      "es": "Bolsas"
+    },
+    "pack": "500 / Bundle"
+  },
+  {
+    "sku": "VT-0153",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[100 ct] 55-60 Gallon 38\" x 58\" Low Density Trash Bags | 1.2 Mil",
+      "ar": "[100 قطعة] 55-60 جالون 38\" x 58\" أكياس قمامة منخفضة الكثافة | 1.2 مل",
+      "es": "[100 unidades] 55-60 galón 38\" x 58\" Bolsas de basura de baja densidad | 1.2 mil"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0154",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[100 ct] 33 Gallon 38\" x 58\" Low Density Trash Bags | 1.2 Mil",
+      "ar": "[100 قطعة] 33 جالون 38\" x 58\" أكياس قمامة منخفضة الكثافة | 1.2 مل",
+      "es": "[100 unidades] 33 galón 38\" x 58\" Bolsas de basura de baja densidad | 1.2 mil"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0155",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[100 ct] 45 Gallon 38\" x 58\" Low Density Trash Bags | 1.2 Mil",
+      "ar": "[100 قطعة] 45 جالون 38\" x 58\" أكياس قمامة منخفضة الكثافة | 1.2 مل",
+      "es": "[100 unidades] 45 galón 38\" x 58\" Bolsas de basura de baja densidad | 1.2 mil"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "100 ct"
+  },
+  {
+    "sku": "VT-0156",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[4ct] 1 Gallon Floor Cleaner | Lavender Scent",
+      "ar": "[4 قطعة] 1 جالون منظف أرضيات | برائحة اللافندر",
+      "es": "[4 unidades] 1 galón Limpiador de pisos | Aroma de lavanda"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "4ct"
+  },
+  {
+    "sku": "VT-0157",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[4ct] 1 Gallon Heavy Duty Oven & Grill Cleaner",
+      "ar": "[4 قطعة] 1 جالون منظف قوي للأفران والشوايات",
+      "es": "[4 unidades] 1 galón Limpiador potente de hornos y parrillas"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "4ct"
+  },
+  {
+    "sku": "VT-0158",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[4ct] Dish One Soap 1 Gallon Pot & Pan Cleaner",
+      "ar": "[4 قطعة] صابون Dish One 1 جالون منظف الأواني والمقالي",
+      "es": "[4 unidades] Jabón Dish One 1 galón Limpiador de ollas y sartenes"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "4ct"
+  },
+  {
+    "sku": "VT-0159",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[6ct] 1 Gallon Bleach Cleaner",
+      "ar": "[6 قطعة] 1 جالون منظف مبيض",
+      "es": "[6 unidades] 1 galón Limpiador con lejía"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "6ct"
+  },
+  {
+    "sku": "VT-0160",
+    "category": "Janitorial and Cleaning",
+    "name": {
+      "en": "[3ct] 1 Gallon Bleach Cleaner Clorox",
+      "ar": "[3 قطعة] 1 جالون منظف مبيض Clorox",
+      "es": "[3 unidades] 1 galón Limpiador con lejía Clorox"
+    },
+    "categoryLabel": {
+      "en": "Janitorial and Cleaning",
+      "ar": "مستلزمات النظافة والتنظيف",
+      "es": "Limpieza e higiene"
+    },
+    "pack": "3ct"
+  },
+  {
+    "sku": "VT-0161",
+    "category": "Deli Containers",
+    "name": {
+      "en": "[240ct] 8 oz PP Plastic Heavy Duty Deli Containers with Lids | Microwavable | Clear",
+      "ar": "[240 قطعة] 8 أونصة عبوات ديلي بلاستيكية PP عالية المتانة مع أغطية | قابل للميكروويف | شفاف",
+      "es": "[240 unidades] 8 oz Envases deli resistentes de plástico PP con tapas | Apto para microondas | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Deli Containers",
+      "ar": "عبوات ديلي",
+      "es": "Envases deli"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0162",
+    "category": "Deli Containers",
+    "name": {
+      "en": "[240ct] 12 oz PP Plastic Heavy Duty Deli Containers with Lids | Microwavable | Clear",
+      "ar": "[240 قطعة] 12 أونصة عبوات ديلي بلاستيكية PP عالية المتانة مع أغطية | قابل للميكروويف | شفاف",
+      "es": "[240 unidades] 12 oz Envases deli resistentes de plástico PP con tapas | Apto para microondas | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Deli Containers",
+      "ar": "عبوات ديلي",
+      "es": "Envases deli"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0163",
+    "category": "Deli Containers",
+    "name": {
+      "en": "[240ct] 16 oz PP Plastic Heavy Duty Deli Containers with Lids | Microwavable | Clear",
+      "ar": "[240 قطعة] 16 أونصة عبوات ديلي بلاستيكية PP عالية المتانة مع أغطية | قابل للميكروويف | شفاف",
+      "es": "[240 unidades] 16 oz Envases deli resistentes de plástico PP con tapas | Apto para microondas | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Deli Containers",
+      "ar": "عبوات ديلي",
+      "es": "Envases deli"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0164",
+    "category": "Deli Containers",
+    "name": {
+      "en": "[240ct] 24 oz PP Plastic Heavy Duty Deli Containers with Lids | Microwavable | Clear",
+      "ar": "[240 قطعة] 24 أونصة عبوات ديلي بلاستيكية PP عالية المتانة مع أغطية | قابل للميكروويف | شفاف",
+      "es": "[240 unidades] 24 oz Envases deli resistentes de plástico PP con tapas | Apto para microondas | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Deli Containers",
+      "ar": "عبوات ديلي",
+      "es": "Envases deli"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0165",
+    "category": "Deli Containers",
+    "name": {
+      "en": "[240ct] 32 oz PP Plastic Heavy Duty Deli Containers with Lids | Microwavable | Clear",
+      "ar": "[240 قطعة] 32 أونصة عبوات ديلي بلاستيكية PP عالية المتانة مع أغطية | قابل للميكروويف | شفاف",
+      "es": "[240 unidades] 32 oz Envases deli resistentes de plástico PP con tapas | Apto para microondas | Transparente"
+    },
+    "categoryLabel": {
+      "en": "Deli Containers",
+      "ar": "عبوات ديلي",
+      "es": "Envases deli"
+    },
+    "pack": "240ct"
+  },
+  {
+    "sku": "VT-0166",
+    "category": "Chopsticks",
+    "name": {
+      "en": "[3,000ct] 7.8\" Plastic Wrapped Bamboo Round Chopsticks",
+      "ar": "[3,000 قطعة] 7.8\" عيدان طعام خيزران دائرية مغلفة بالبلاستيك",
+      "es": "[3,000 unidades] 7.8\" Palillos redondos de bambú envueltos en plástico"
+    },
+    "categoryLabel": {
+      "en": "Chopsticks",
+      "ar": "عيدان طعام",
+      "es": "Palillos chinos"
+    },
+    "pack": "3,000ct"
+  },
+  {
+    "sku": "VT-0167",
+    "category": "Chopsticks",
+    "name": {
+      "en": "[2,000ct] 9\" Twin Paper-Wrapped Bamboo Chopsticks-knots",
+      "ar": "[2,000 قطعة] 9\" زوج عيدان طعام خيزران بعُقد مغلف بالورق",
+      "es": "[2,000 unidades] 9\" Par de palillos de bambú con nudos envueltos en papel"
+    },
+    "categoryLabel": {
+      "en": "Chopsticks",
+      "ar": "عيدان طعام",
+      "es": "Palillos chinos"
+    },
+    "pack": "2,000ct"
+  },
+  {
+    "sku": "VT-0168",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "12\" x 12\" Black Check Deli Sandwich Wrap Paper - 5,000/Case",
+      "ar": "12\" x 12\" ورق تغليف ساندويتشات ديلي مربعات سوداء - 5,000/كرتونة",
+      "es": "12\" x 12\" Papel para envolver sándwiches deli a cuadros negros - 5,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "5,000 / Case"
+  },
+  {
+    "sku": "VT-0169",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "12\" x 12\" Red Check Deli Sandwich Wrap Paper - 5,000/Case",
+      "ar": "12\" x 12\" ورق تغليف ساندويتشات ديلي مربعات حمراء - 5,000/كرتونة",
+      "es": "12\" x 12\" Papel para envolver sándwiches deli a cuadros rojos - 5,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "5,000 / Case"
+  },
+  {
+    "sku": "VT-0170",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "6\" x 10 3/4\" Customizable Interfolded White Deli Wrap Wax Paper - 6,000/Case",
+      "ar": "6\" x 10 3/4\" ورق شمعي أبيض متداخل الطي لتغليف ديلي قابل للتخصيص - 6,000/كرتونة",
+      "es": "6\" x 10 3/4\" Papel encerado blanco interplegado personalizable para envolver alimentos deli - 6,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "6,000 / Case"
+  },
+  {
+    "sku": "VT-0171",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "8\" x 10 3/4\" Customizable Interfolded White Deli Wrap Wax Paper - 6,000/Case",
+      "ar": "8\" x 10 3/4\" ورق شمعي أبيض متداخل الطي لتغليف ديلي قابل للتخصيص - 6,000/كرتونة",
+      "es": "8\" x 10 3/4\" Papel encerado blanco interplegado personalizable para envolver alimentos deli - 6,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "6,000 / Case"
+  },
+  {
+    "sku": "VT-0172",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "10\" x 10 3/4\" Customizable Interfolded White Deli Wrap Wax Paper - 6,000/Case",
+      "ar": "10\" x 10 3/4\" ورق شمعي أبيض متداخل الطي لتغليف ديلي قابل للتخصيص - 6,000/كرتونة",
+      "es": "10\" x 10 3/4\" Papel encerado blanco interplegado personalizable para envolver alimentos deli - 6,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "6,000 / Case"
+  },
+  {
+    "sku": "VT-0173",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "12\" x 10 3/4\" Customizable Interfolded White Deli Wrap Wax Paper - 6,000/Case",
+      "ar": "12\" x 10 3/4\" ورق شمعي أبيض متداخل الطي لتغليف ديلي قابل للتخصيص - 6,000/كرتونة",
+      "es": "12\" x 10 3/4\" Papel encerado blanco interplegado personalizable para envolver alimentos deli - 6,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "6,000 / Case"
+  },
+  {
+    "sku": "VT-0174",
+    "category": "Deli Sandwich Wrap",
+    "name": {
+      "en": "15\" x 10 3/4\" Customizable Interfolded White Deli Wrap Wax Paper - 6,000/Case",
+      "ar": "15\" x 10 3/4\" ورق شمعي أبيض متداخل الطي لتغليف ديلي قابل للتخصيص - 6,000/كرتونة",
+      "es": "15\" x 10 3/4\" Papel encerado blanco interplegado personalizable para envolver alimentos deli - 6,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Deli Sandwich Wrap",
+      "ar": "ورق تغليف الساندويتشات",
+      "es": "Papel para envolver sándwiches"
+    },
+    "pack": "6,000 / Case"
+  },
+  {
+    "sku": "VT-0175",
+    "category": "Food Trays",
+    "name": {
+      "en": "Specialty Quality Packaging #50 1/2 lb. Red Plaid Paper Food Tray - 1,000/Case",
+      "ar": "Specialty Quality Packaging #50 1/2 رطل صينية طعام ورقية بنقشة مربعات حمراء - 1,000/كرتونة",
+      "es": "Specialty Quality Packaging #50 1/2 lb Bandeja de comida de papel a cuadros rojos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Food Trays",
+      "ar": "صواني طعام",
+      "es": "Bandejas de comida"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0176",
+    "category": "Food Trays",
+    "name": {
+      "en": "Specialty Quality Packaging #100 1 lb. Red Plaid Paper Food Tray - 1,000/Case",
+      "ar": "Specialty Quality Packaging #100 1 رطل صينية طعام ورقية بنقشة مربعات حمراء - 1,000/كرتونة",
+      "es": "Specialty Quality Packaging #100 1 lb Bandeja de comida de papel a cuadros rojos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Food Trays",
+      "ar": "صواني طعام",
+      "es": "Bandejas de comida"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0177",
+    "category": "Food Trays",
+    "name": {
+      "en": "Specialty Quality Packaging #200 2 lb. Red Plaid Paper Food Tray - 1,000/Case",
+      "ar": "Specialty Quality Packaging #200 2 رطل صينية طعام ورقية بنقشة مربعات حمراء - 1,000/كرتونة",
+      "es": "Specialty Quality Packaging #200 2 lb Bandeja de comida de papel a cuadros rojos - 1,000/caja"
+    },
+    "categoryLabel": {
+      "en": "Food Trays",
+      "ar": "صواني طعام",
+      "es": "Bandejas de comida"
+    },
+    "pack": "1,000 / Case"
+  },
+  {
+    "sku": "VT-0178",
+    "category": "Food Trays",
+    "name": {
+      "en": "Specialty Quality Packaging #300 3 lb. Red Plaid Paper Food Tray - 500/Case",
+      "ar": "Specialty Quality Packaging #300 3 رطل صينية طعام ورقية بنقشة مربعات حمراء - 500/كرتونة",
+      "es": "Specialty Quality Packaging #300 3 lb Bandeja de comida de papel a cuadros rojos - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Food Trays",
+      "ar": "صواني طعام",
+      "es": "Bandejas de comida"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0179",
+    "category": "Food Trays",
+    "name": {
+      "en": "Specialty Quality Packaging #500 5 lb. Red Plaid Paper Food Tray - 500/Case",
+      "ar": "Specialty Quality Packaging #500 5 رطل صينية طعام ورقية بنقشة مربعات حمراء - 500/كرتونة",
+      "es": "Specialty Quality Packaging #500 5 lb Bandeja de comida de papel a cuadros rojos - 500/caja"
+    },
+    "categoryLabel": {
+      "en": "Food Trays",
+      "ar": "صواني طعام",
+      "es": "Bandejas de comida"
+    },
+    "pack": "500 / Case"
+  },
+  {
+    "sku": "VT-0180",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[3,000ct] 15\" x 17\" 2-Ply Dinner Napkins | 1/8 Fold | White",
+      "ar": "[3,000 قطعة] 15\" x 17\" مناديل عشاء بطبقتين | 1/8 طي | أبيض",
+      "es": "[3,000 unidades] 15\" x 17\" Servilletas de cena de 2 capas | 1/8 Plegado | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "3,000ct"
+  },
+  {
+    "sku": "VT-0181",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[4,000ct] 9\" x 9\" 1-Ply Beverage Napkins | 1/4 Fold | White",
+      "ar": "[4,000 قطعة] 9\" x 9\" مناديل مشروبات بطبقة واحدة | 1/4 طي | أبيض",
+      "es": "[4,000 unidades] 9\" x 9\" Servilletas para bebidas de 1 capa | 1/4 Plegado | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "4,000ct"
+  },
+  {
+    "sku": "VT-0182",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[4,000ct] 9\" x 9\" 1-Ply Beverage Napkins | 1/4 Fold | Black",
+      "ar": "[4,000 قطعة] 9\" x 9\" مناديل مشروبات بطبقة واحدة | 1/4 طي | أسود",
+      "es": "[4,000 unidades] 9\" x 9\" Servilletas para bebidas de 1 capa | 1/4 Plegado | Negro"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "4,000ct"
+  },
+  {
+    "sku": "VT-0183",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[6,000ct] 6.3\" x 8.3\" 2-Ply Dispenser Napkins | Single Fold | White",
+      "ar": "[6,000 قطعة] 6.3\" x 8.3\" مناديل موزع بطبقتين | طية واحدة | أبيض",
+      "es": "[6,000 unidades] 6.3\" x 8.3\" Servilletas de dispensador de 2 capas | Plegado simple | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "6,000ct"
+  },
+  {
+    "sku": "VT-0184",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[9,000ct] 7\" x 13.4\" 1-Ply Napkins | Tall-Fold | 1/6 Fold | White",
+      "ar": "[9,000 قطعة] 7\" x 13.4\" مناديل بطبقة واحدة | طي طويل | 1/6 طي | أبيض",
+      "es": "[9,000 unidades] 7\" x 13.4\" Servilletas de 1 capa | Plegado alto | 1/6 Plegado | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "9,000ct"
+  },
+  {
+    "sku": "VT-0185",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[6,000ct] 12\" x 12\" 1-Ply Lunch Napkins | 1/4 Fold | White",
+      "ar": "[6,000 قطعة] 12\" x 12\" مناديل غداء بطبقة واحدة | 1/4 طي | أبيض",
+      "es": "[6,000 unidades] 12\" x 12\" Servilletas de almuerzo de 1 capa | 1/4 Plegado | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "6,000ct"
+  },
+  {
+    "sku": "VT-0186",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[4,000ct] 17\" x 17\" 1-Ply Dinner Napkins | 1/4 Fold | White",
+      "ar": "[4,000 قطعة] 17\" x 17\" مناديل عشاء بطبقة واحدة | 1/4 طي | أبيض",
+      "es": "[4,000 unidades] 17\" x 17\" Servilletas de cena de 1 capa | 1/4 Plegado | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "4,000ct"
+  },
+  {
+    "sku": "VT-0187",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[6,000ct] 8\" x 13\" 1-Ply Dispenser Napkins | Single Fold | Kraft",
+      "ar": "[6,000 قطعة] 8\" x 13\" مناديل موزع بطبقة واحدة | طية واحدة | كرافت",
+      "es": "[6,000 unidades] 8\" x 13\" Servilletas de dispensador de 1 capa | Plegado simple | Kraft"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "6,000ct"
+  },
+  {
+    "sku": "VT-0188",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[4,000ct] 8.8\" x 9\" Multifold Paper Hand Towel | White",
+      "ar": "[4,000 قطعة] 8.8\" x 9\" مناديل ورقية لليد متعددة الطيات | أبيض",
+      "es": "[4,000 unidades] 8.8\" x 9\" Toallas de mano de papel multiplegadas | Blanco"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "4,000ct"
+  },
+  {
+    "sku": "VT-0189",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[6 Rolls] 7.8\" Hardwound Roll Towels | White | 800'",
+      "ar": "[6 لفات] 7.8\" لفات مناشف ورقية محكمة اللف | أبيض | 800'",
+      "es": "[6 rollos] 7.8\" Rollos de toallas de papel de bobinado firme | Blanco | 800'"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "6 Rolls"
+  },
+  {
+    "sku": "VT-0190",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "[6 Rolls] 7.8\" Hardwound Roll Towels | Brown | 800'",
+      "ar": "[6 لفات] 7.8\" لفات مناشف ورقية محكمة اللف | بني | 800'",
+      "es": "[6 rollos] 7.8\" Rollos de toallas de papel de bobinado firme | Marrón | 800'"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "6 Rolls"
+  },
+  {
+    "sku": "VT-0191",
+    "category": "Napkins & Paper Products",
+    "name": {
+      "en": "2-Ply 720' Universal Jumbo Toilet Paper Roll with 9\" Diameter - 12/Case",
+      "ar": "بطبقتين 720' لفة ورق تواليت جامبو عالمية بقطر 9\" - 12/كرتونة",
+      "es": "de 2 capas 720' Rollo de papel higiénico jumbo universal de 9\" de diámetro - 12/caja"
+    },
+    "categoryLabel": {
+      "en": "Napkins & Paper Products",
+      "ar": "مناديل ومنتجات ورقية",
+      "es": "Servilletas y productos de papel"
+    },
+    "pack": "12 / Case"
+  }
+]

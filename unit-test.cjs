@@ -1,0 +1,25 @@
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
+const html=fs.readFileSync('index.html','utf8');
+const js=html.match(/<script>\s*(const CATALOG[\s\S]*?)<\/script>/)[1];
+class E{constructor(){this.value='';this.checked=false;this.hidden=false;this.textContent='';this.innerHTML='';this.dataset={};this.classList={toggle(){}};this.open=false;}addEventListener(){}setAttribute(){}scrollIntoView(){}showModal(){this.open=true}close(){this.open=false}insertAdjacentHTML(_,s){this.innerHTML+=s}}
+const els=new Map();const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)};
+get('sort').value='default';const storage=new Map();const document={getElementById:get,documentElement:{},querySelectorAll:()=>[],addEventListener(){},createElement:()=>new E()};
+const context=vm.createContext({document,window:{},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},console,setTimeout,Map,Set,URL,Blob,FormData,Intl,location:{origin:'https://example.com',pathname:'/'}});vm.runInContext(js,context);const run=s=>vm.runInContext(s,context);
+assert.equal(run('catalog.length'),191);assert.equal(run('categories.length'),23);assert.ok(run('catalog.every(p=>p.name.en&&p.name.ar&&p.name.es&&p.name.ar!==p.name.en&&p.name.es!==p.name.en)'));assert.equal(run('new Set(catalog.map(p=>p.sku)).size'),191);
+assert.equal(run('catalog.filter(p=>matches(p,"VT-0068")).length'),1);
+assert.equal(run('catalog.filter(p=>matches(p,"guantes")).length'),10);
+assert.ok(run('catalog.filter(p=>matches(p,"أكواب")).length')>10);
+assert.ok(run('catalog.filter(p=>matches(p,"clamshell")).length')>10);
+assert.equal(run('validQty(-20)'),0);assert.equal(run('validQty(11000)'),9999);assert.equal(run('validQty("bad")'),0);assert.equal(run('validQty(2.7)'),2);
+run('setQty("VT-0001",3);setQty("VT-0068",5)');assert.equal(run('total()'),8);assert.equal(get('cartCount').textContent,8);run('setQty("VT-0001",0)');assert.equal(run('total()'),5);
+assert.ok(storage.get('velvet13-cart').includes('VT-0068'));
+run('lang="ar";localize()');assert.equal(document.documentElement.dir,'rtl');assert.ok(get('products').innerHTML.includes('شوك'));
+run('lang="es";localize()');assert.equal(document.documentElement.dir,'ltr');assert.ok(get('products').innerHTML.includes('Tenedores'));
+get('category').value='Gloves';get('color').value='Black';run('render()');assert.match(get('results').textContent,/^4 /);
+get('category').value='';get('color').value='';get('search').value='VT-0068';run('render()');assert.match(get('results').textContent,/^1 /);
+assert.ok(get('products').innerHTML.includes('VT-0068'));assert.ok(get('products').innerHTML.includes('Foto verificada pendiente'));
+assert.equal(run('esc("<script>")'),'&lt;script&gt;');assert.equal(run('csvVal("=1+1")'),'"\'=1+1"');
+assert.ok(run('Object.keys(UI.en).every(k=>UI.ar[k]&&UI.es[k])'));assert.equal(run('isOwner'),false);assert.equal(get('connection').hidden,false);
+run('allDepts=true;renderDepartments()');assert.equal((get('departments').innerHTML.match(/data-category=/g)||[]).length,23);
+assert.ok(html.includes('data:image/webp;base64,'));assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,2);
+console.log('PASS: actual JavaScript executed with simulated DOM: counts, unique SKUs, 3-language names and dictionary, Arabic/Spanish/SKU/alias search, filter conjunction, quantity limits and persistence, RTL/language rendering, 23 department buttons, HTML escaping, CSV formula sanitization, preview/admin default, bundled images.');
