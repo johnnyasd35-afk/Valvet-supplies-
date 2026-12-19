@@ -1,49 +1,15 @@
-CREATE TABLE IF NOT EXISTS users (
-    id BIGSERIAL PRIMARY KEY,
-    full_name VARCHAR(150) NOT NULL,
-    email VARCHAR(180) UNIQUE NOT NULL,
-    password_hash VARCHAR(255) NOT NULL,
-    phone VARCHAR(40),
-    company_name VARCHAR(150),
-    role VARCHAR(20) NOT NULL DEFAULT 'CUSTOMER',
-    preferred_lang VARCHAR(5) DEFAULT 'ar',
-    is_active BOOLEAN DEFAULT TRUE,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE TABLE IF NOT EXISTS products (
-    id BIGSERIAL PRIMARY KEY,
-    sku VARCHAR(50) UNIQUE NOT NULL,
-    category VARCHAR(80) NOT NULL,
-    name_ar VARCHAR(200) NOT NULL,
-    name_en VARCHAR(200) NOT NULL,
-    name_es VARCHAR(200) NOT NULL,
-    desc_ar TEXT,
-    desc_en TEXT,
-    desc_es TEXT,
-    dimensions VARCHAR(120),
-    packaging VARCHAR(150),
-    material VARCHAR(120),
-    weight_kg NUMERIC(10,2),
-    stock_qty INT NOT NULL DEFAULT 0,
-    low_stock_threshold INT DEFAULT 10,
-    image_url VARCHAR(500) NOT NULL,
-    is_visible BOOLEAN DEFAULT TRUE,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE TABLE IF NOT EXISTS orders (
-    id BIGSERIAL PRIMARY KEY,
-    order_code VARCHAR(40) UNIQUE NOT NULL,
-    user_id BIGINT REFERENCES users(id),
-    status VARCHAR(30) DEFAULT 'PENDING',
-    notes TEXT,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE TABLE IF NOT EXISTS order_items (
-    id BIGSERIAL PRIMARY KEY,
-    order_id BIGINT REFERENCES orders(id) ON DELETE CASCADE,
-    product_id BIGINT REFERENCES products(id),
-    quantity INT NOT NULL CHECK (quantity > 0)
-);
+create table public.owners(id uuid primary key references auth.users(id));
+create table public.orders(id uuid primary key default gen_random_uuid(), customer_id uuid not null references auth.users(id), created_at timestamptz not null default now(), customer jsonb not null, items jsonb not null check(jsonb_typeof(items)='array' and jsonb_array_length(items)>0), status text not null default 'Pending' check(status in ('Pending','Confirmed','Processing','Shipped','Delivered','Cancelled')));
+alter table public.owners enable row level security;
+alter table public.orders enable row level security;
+revoke all on public.owners,public.orders from anon,authenticated;
+grant select on public.owners to authenticated;
+grant select on public.orders to authenticated;
+grant insert(customer_id,customer,items) on public.orders to authenticated;
+grant update(status) on public.orders to authenticated;
+create policy owner_self on public.owners for select to authenticated using(id=auth.uid());
+create policy read_orders on public.orders for select to authenticated using(customer_id=auth.uid() or exists(select 1 from public.owners where id=auth.uid()));
+create policy create_orders on public.orders for insert to authenticated with check(customer_id=auth.uid() and status='Pending');
+create policy owner_update on public.orders for update to authenticated using(exists(select 1 from public.owners where id=auth.uid())) with check(exists(select 1 from public.owners where id=auth.uid()));
+-- After owner signs up, run as project administrator with actual UUID:
+-- insert into public.owners(id) values ('OWNER_UUID');
