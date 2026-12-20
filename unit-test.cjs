@@ -17,9 +17,9 @@ run('lang="ar";localize()');assert.equal(document.documentElement.dir,'rtl');ass
 run('lang="es";localize()');assert.equal(document.documentElement.dir,'ltr');assert.ok(get('products').innerHTML.includes('Tenedores'));
 get('category').value='Gloves';get('color').value='Black';run('render()');assert.match(get('results').textContent,/^4 /);
 get('category').value='';get('color').value='';get('search').value='VT-0068';run('render()');assert.match(get('results').textContent,/^1 /);
-assert.ok(get('products').innerHTML.includes('VT-0068'));assert.ok(get('products').innerHTML.includes('Foto verificada pendiente'));
+assert.ok(get('products').innerHTML.includes('VT-0068'));assert.ok(get('products').innerHTML.includes('Foto del catálogo del proveedor'));
 assert.equal(run('esc("<script>")'),'&lt;script&gt;');assert.equal(run('csvVal("=1+1")'),'"\'=1+1"');
 assert.ok(run('Object.keys(UI.en).every(k=>UI.ar[k]&&UI.es[k])'));assert.equal(run('isOwner'),false);assert.equal(get('connection').hidden,false);
 run('allDepts=true;renderDepartments()');assert.equal((get('departments').innerHTML.match(/data-category=/g)||[]).length,23);
-assert.ok(html.includes('data:image/webp;base64,'));assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,2);
+assert.ok(html.includes('data:image/webp;base64,'));assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,173);assert.equal(run('Object.keys(PHOTO_MAP).length'),191);assert.equal(run('Object.keys(PHOTO_FILES).length'),171);assert.equal(run('Object.values(PHOTO_MAP).filter(x=>x.kind==="exact").length'),136);assert.ok(run('catalog.every(p=>asset(p).url.startsWith("data:image/webp;base64,"))'));assert.equal(run('JSON.stringify(bulkParse("VT-0001, 2\\nVT-0068, 3"))'),'{"VT-0001":2,"VT-0068":3}');assert.equal(run('bulkParse("bad, 2")'),null);assert.equal(run('bulkParse("VT-0001, -2")'),null);
 console.log('PASS: actual JavaScript executed with simulated DOM: counts, unique SKUs, 3-language names and dictionary, Arabic/Spanish/SKU/alias search, filter conjunction, quantity limits and persistence, RTL/language rendering, 23 department buttons, HTML escaping, CSV formula sanitization, preview/admin default, bundled images.');

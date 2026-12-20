@@ -1,0 +1,148 @@
+tag|Wholesale restaurant & kitchen supplies|مستلزمات المطاعم والمطابخ بالجملة|Suministros mayoristas para restaurantes y cocinas
+language|Language|اللغة|Idioma
+account|My account|حسابي|Mi cuenta
+cart|Order list|قائمة الطلب|Lista de pedido
+all|All departments|كل الأقسام|Todos los departamentos
+catalog|Browse catalog|تصفح الكتالوج|Ver catálogo
+quick|Quick order by SKU|طلب سريع بالكود|Pedido rápido por SKU
+calculator|Case calculator|حاسبة الكراتين|Calculadora de cajas
+hero|Your business. Our supply solutions.|كل ما يحتاجه نشاطك التجاري|Tu negocio. Nuestras soluciones.
+intro|Choose foodservice supplies, build your case order and request a quote. No online prices or payment.|اختر مستلزمات المطاعم وحدد الكميات بالكرتونة وأرسل طلب عرض سعر. لا توجد أسعار أو دفع إلكتروني.|Elige suministros, prepara tu pedido por caja y solicita una cotización. Sin precios ni pagos en línea.
+cover|Representative marketing imagery; not exact SKU photographs.|صورة تسويقية توضيحية، وليست صورًا مطابقة لكل رمز منتج.|Imagen publicitaria representativa; no son fotografías exactas de los SKU.
+products|Products|المنتجات|Productos
+departments|Departments|الأقسام|Departamentos
+caseorder|Order by case|الطلب بالكرتونة|Pedido por caja
+noPrice|Request a quote|اطلب عرض سعر|Solicitar cotización
+search|Search by name, SKU, material, size or color|ابحث بالاسم أو الكود أو الخامة أو المقاس أو اللون|Busca por nombre, SKU, material, tamaño o color
+find|Search|بحث|Buscar
+shop|Shop by department|تسوق حسب القسم|Compra por departamento
+filter|Filters|الفلاتر|Filtros
+category|Department|القسم|Departamento
+color|Color|اللون|Color
+material|Material / type|الخامة / النوع|Material / tipo
+size|Size / capacity|المقاس / السعة|Tamaño / capacidad
+any|Any|الكل|Cualquiera
+saved|Saved products|المنتجات المفضلة|Productos guardados
+selected|Selected products|المنتجات المختارة|Productos seleccionados
+reset|Clear filters|مسح الفلاتر|Limpiar filtros
+sort|Sort|الترتيب|Orden
+default|Catalog order|ترتيب الكتالوج|Orden del catálogo
+az|Name A–Z|الاسم تصاعديًا|Nombre A–Z
+za|Name Z–A|الاسم تنازليًا|Nombre Z–A
+list|Grid / list|شبكة / قائمة|Cuadrícula / lista
+compare|Compare|مقارنة|Comparar
+matches|Matching products|منتجات مطابقة|Productos encontrados
+more|Load more|عرض المزيد|Cargar más
+empty|No matching products.|لا توجد منتجات مطابقة.|No hay productos coincidentes.
+photo|Verified photo pending|الصورة الموثقة قيد الإضافة|Foto verificada pendiente
+case|Cases / packs|كراتين / عبوات|Cajas / paquetes
+details|Details|التفاصيل|Detalles
+add|Add to order|أضف للطلب|Añadir al pedido
+qty|Quantity|الكمية|Cantidad
+close|Close|إغلاق|Cerrar
+remove|Remove|حذف|Quitar
+total|Total cases / packs|إجمالي الكراتين / العبوات|Total de cajas / paquetes
+export|Export CSV|تصدير CSV|Exportar CSV
+clear|Clear order|إفراغ الطلب|Vaciar pedido
+name|Full name|الاسم بالكامل|Nombre completo
+company|Company|الشركة|Empresa
+email|Email|البريد الإلكتروني|Correo electrónico
+phone|Phone|الهاتف|Teléfono
+address|Delivery address|عنوان التسليم|Dirección de entrega
+notes|Notes / delivery preferences|الملاحظات / تفضيلات التسليم|Notas / preferencias de entrega
+submit|Submit order request|إرسال طلب الأوردر|Enviar solicitud de pedido
+signin|Sign in|تسجيل الدخول|Iniciar sesión
+signup|Create account|إنشاء حساب|Crear cuenta
+password|Password|كلمة المرور|Contraseña
+logout|Sign out|تسجيل الخروج|Cerrar sesión
+myorders|My orders|طلباتي|Mis pedidos
+owner|Administration|الإدارة|Administración
+orders|Orders|الطلبات|Pedidos
+inventory|Inventory & photos|المخزون والصور|Inventario y fotos
+status|Status|الحالة|Estado
+date|Date|التاريخ|Fecha
+reorder|Reorder|إعادة الطلب|Repetir pedido
+refresh|Refresh|تحديث|Actualizar
+save|Save|حفظ|Guardar
+sku|SKU|كود الصنف|SKU
+stock|Stock (cases)|المخزون (كراتين)|Existencias (cajas)
+unknown|Not yet confirmed|غير مؤكد بعد|Aún sin confirmar
+photoURL|Authorized photo URL (HTTPS)|رابط الصورة المصرح بها (HTTPS)|URL de foto autorizada (HTTPS)
+license|Source / license or permission|المصدر / الترخيص أو الإذن|Fuente / licencia o permiso
+confirmRights|I verified the image matches this SKU and is authorized for use.|أؤكد أن الصورة مطابقة للصنف ومصرح باستخدامها.|Confirmo que la imagen coincide con el SKU y está autorizada.
+offline|Preview mode: browse and export only. Secure accounts and order submission require server configuration.|وضع المعاينة: التصفح والتصدير فقط. الحسابات وإرسال الطلبات يتطلبان إعداد الخادم.|Modo de vista previa: solo navegación y exportación. Las cuentas y los pedidos requieren configurar el servidor.
+loginFirst|Sign in before submitting an order.|سجل الدخول قبل إرسال الطلب.|Inicia sesión antes de enviar un pedido.
+emptyCart|Your order list is empty.|قائمة الطلب فارغة.|Tu lista de pedido está vacía.
+sent|Order saved successfully. Reference:|تم حفظ الطلب بنجاح. الرقم المرجعي:|Pedido guardado correctamente. Referencia:
+notSent|Email delivery is processed separately if configured; delivery is not confirmed here.|يتم إرسال البريد بشكل منفصل إذا تم إعداد الخدمة، ولا يتم تأكيد التسليم هنا.|El correo se procesa por separado si está configurado; aquí no se confirma la entrega.
+checkEmail|Check your email to confirm your account before signing in.|راجع بريدك لتأكيد الحساب قبل تسجيل الدخول.|Revisa tu correo para confirmar la cuenta antes de iniciar sesión.
+error|Operation failed. Check your connection and settings, then try again.|تعذر تنفيذ العملية. تحقق من الاتصال والإعدادات ثم أعد المحاولة.|La operación falló. Comprueba la conexión y la configuración e inténtalo de nuevo.
+loading|Loading…|جاري التحميل…|Cargando…
+invalid|Enter valid information.|أدخل معلومات صحيحة.|Introduce información válida.
+noOrders|No orders found.|لا توجد طلبات.|No se encontraron pedidos.
+compareMin|Select two to four products to compare.|اختر منتجين إلى أربعة للمقارنة.|Selecciona de dos a cuatro productos para comparar.
+units|Units needed|عدد القطع المطلوبة|Unidades necesarias
+packsize|Units per case|عدد القطع بالكرتونة|Unidades por caja
+calculate|Calculate|احسب|Calcular
+result|Required cases|الكراتين المطلوبة|Cajas necesarias
+chooseSKU|Enter a product SKU|أدخل كود المنتج|Introduce un SKU
+pending|Pending|قيد المراجعة|Pendiente
+confirmed|Confirmed|مؤكد|Confirmado
+processing|Processing|قيد التجهيز|En preparación
+shipped|Shipped|تم الشحن|Enviado
+delivered|Delivered|تم التسليم|Entregado
+cancelled|Cancelled|ملغى|Cancelado
+footer|Confirm specifications and availability before purchase.|يرجى تأكيد المواصفات والتوفر قبل الشراء.|Confirma especificaciones y disponibilidad antes de comprar.
+verified|Verified product photograph|صورة موثقة للمنتج|Fotografía verificada del producto
+noStock|Inventory not confirmed|المخزون غير مؤكد|Inventario sin confirmar
+outStock|Out of stock|غير متوفر|Agotado
+inStock|Available|متوفر|Disponible
+resetPass|Reset password|إعادة تعيين كلمة المرور|Restablecer contraseña
+resetDone|If the account exists, check your email for a reset link.|إذا كان الحساب موجودًا، راجع بريدك لرابط إعادة التعيين.|Si existe la cuenta, revisa el correo para restablecerla.
+newPass|New password|كلمة مرور جديدة|Nueva contraseña
+passUpdated|Password updated.|تم تحديث كلمة المرور.|Contraseña actualizada.
+orderEmail|Open email draft|افتح مسودة البريد|Abrir borrador de correo
+emailHelp|Your email app opens a draft; you must send it yourself.|سيفتح تطبيق بريدك مسودة، ويجب إرسالها بنفسك.|Tu aplicación de correo abre un borrador; debes enviarlo tú mismo.
+business|Shop by business need|تسوق حسب استخدامك|Compra según tu negocio
+takeout|Takeout & delivery|التيك أواي والتوصيل|Comida para llevar y entrega
+coffee|Coffee & beverages|القهوة والمشروبات|Café y bebidas
+dining|Dining & catering|المطاعم والضيافة|Comedores y catering
+kitchen|Kitchen & prep|المطبخ والتحضير|Cocina y preparación
+cleaning|Cleaning & sanitation|النظافة والتعقيم|Limpieza e higiene
+fewer|Show fewer departments|عرض أقسام أقل|Mostrar menos departamentos
+allDepts|View all 23 departments|عرض كل الأقسام الـ23|Ver los 23 departamentos
+photoNote|Only photos with confirmed SKU match and usage rights are displayed.|تظهر فقط الصور المطابقة للصنف والمصرح باستخدامها.|Solo se muestran fotos con coincidencia de SKU y derechos confirmados.
+loginNote|Use an email and a password of at least 8 characters.|استخدم بريدًا إلكترونيًا وكلمة مرور من 8 أحرف على الأقل.|Usa un correo y una contraseña de al menos 8 caracteres.
+orderDetails|Customer & order details|بيانات العميل والطلب|Datos del cliente y pedido
+searchOrders|Search customer, company, email or reference|ابحث بالعميل أو الشركة أو البريد أو رقم الطلب|Busca cliente, empresa, correo o referencia
+confirmedPhoto|Photo confirmation|تأكيد الصورة|Confirmación de foto
+savedOk|Changes saved.|تم حفظ التغييرات.|Cambios guardados.
+photoExact|Supplier listing photo|صورة من صفحة المورد المطابقة|Foto del catálogo del proveedor
+photoReference|Reference photo — verify specifications|صورة مرجعية — تحقق من المواصفات|Foto de referencia — verifica las especificaciones
+photoReferenceHelp|This supplier photograph illustrates the product family. Size, brand, color, material or case pack may differ from the requested item.|صورة المورد توضح عائلة المنتج فقط؛ قد يختلف المقاس أو العلامة أو اللون أو الخامة أو عدد القطع بالكرتونة عن الصنف المطلوب.|Esta foto del proveedor ilustra la familia del producto. El tamaño, la marca, el color, el material o el empaque pueden variar.
+sourceListing|View supplier listing (original language)|عرض صفحة المورد (بلغتها الأصلية)|Ver ficha del proveedor (idioma original)
+assetNotice|Supplier images with confirmed reuse permission; reference images are marked where exact variants could not be matched.|صور موردين بإذن إعادة الاستخدام؛ الصور المرجعية مميزة عندما لا تتطابق كل مواصفات الصنف.|Imágenes de proveedores con permiso de reutilización; las fotos de referencia se indican cuando no coincide la variante exacta.
+quickPick|Quick ordering|الطلب السريع|Pedido rápido
+bulk|Bulk SKU order|طلب عدة أكواد دفعة واحدة|Pedido de varios SKU
+bulkHint|Enter one SKU and case quantity per line, separated by a comma. Example: VT-0001, 3|أدخل كود الصنف وعدد الكراتين في كل سطر، يفصل بينهما فاصلة. مثال: VT-0001, 3|Introduce un SKU y cantidad de cajas por línea, separados por una coma. Ejemplo: VT-0001, 3
+bulkDone|Items added successfully|تمت إضافة الأصناف بنجاح|Productos añadidos correctamente
+bulkInvalid|Some lines are invalid. Nothing was added. Check SKU codes and quantities.|بعض الأسطر غير صحيحة. لم يُضف شيء؛ راجع الأكواد والكميات.|Algunas líneas son inválidas. No se añadió nada. Comprueba SKU y cantidades.
+featured|Ordering essentials|مستلزمات أساسية للطلب|Productos esenciales
+suggestions|Product suggestions|اقتراحات البحث|Sugerencias de productos
+related|Related items|أصناف مشابهة|Productos relacionados
+caseCalc|Calculate quantity|احسب الكمية|Calcular cantidad
+downloadPdf|Download order PDF|تنزيل ملف الطلب PDF|Descargar PDF del pedido
+printDraft|Print / save PDF draft|طباعة / حفظ مسودة PDF|Imprimir / guardar borrador PDF
+purchaseOrder|Purchase order request|طلب شراء|Solicitud de compra
+draftOnly|DRAFT — not submitted|مسودة — لم تُرسل|BORRADOR — no enviado
+emailRecipient|Order inquiries|استفسارات الطلبات|Consultas de pedidos
+mailQueued|Order saved. The PDF is queued for email; delivery has not been confirmed.|تم حفظ الطلب ووضع ملف PDF في قائمة إرسال البريد؛ لم يتأكد التسليم.|Pedido guardado. El PDF está en la cola de correo; entrega no confirmada.
+mailSetup|Order saved, but email sending is not configured yet.|تم حفظ الطلب، لكن خدمة البريد لم تُضبط بعد.|Pedido guardado, pero el correo aún no está configurado.
+mailAccepted|Email provider accepted the PDF message; inbox delivery is not confirmed.|قبل مزود البريد رسالة PDF؛ لا يعني ذلك تأكيد وصولها لصندوق الوارد.|El proveedor aceptó el mensaje PDF; no se confirma la entrega en bandeja.
+mailFailed|Email requires administrator attention.|إرسال البريد يحتاج مراجعة المدير.|El envío requiere revisión del administrador.
+mailCheck|Check email status|تحقق من حالة البريد|Consultar estado del correo
+noPdfServer|Server PDF download requires the deployed Java service. Use the print option in preview.|تنزيل PDF من الخادم يحتاج خدمة Java المنشورة. استخدم الطباعة في وضع المعاينة.|La descarga PDF requiere el servicio Java desplegado. Usa la impresión en vista previa.
+itemsInOrder|Distinct items|الأصناف المختلفة في الطلب|Productos distintos
+photoFallback|Supplier image unavailable|صورة المورد غير متاحة|Imagen del proveedor no disponible
+allItems|View all items|عرض كل المنتجات|Ver todos los productos
+searchResults|Search results|نتائج البحث|Resultados de búsqueda
