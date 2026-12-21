@@ -47,7 +47,7 @@ public class VelvetApplication {
  public ResponseEntity<ClassPathResource> pwaServiceWorker() {
   return ResponseEntity.ok().cacheControl(CacheControl.noStore()).header("Service-Worker-Allowed","/").body(new ClassPathResource("static/sw.js"));
  }
- @GetMapping("/healthz") public Map<String,String> health(){return Map.of("status","ok","version","14");}
+ @GetMapping("/healthz") public Map<String,String> health(){return Map.of("status","ok","version","16");}
  static JsonNode rpc(String fn,Object payload) throws Exception {
   String key=env("SUPABASE_SERVICE_ROLE_KEY");
   HttpRequest req=HttpRequest.newBuilder(URI.create(base()+"/rest/v1/rpc/"+fn)).timeout(Duration.ofSeconds(30)).header("apikey",key).header("Authorization","Bearer "+key).header("Content-Type","application/json").POST(HttpRequest.BodyPublishers.ofString(JSON.writeValueAsString(payload))).build();

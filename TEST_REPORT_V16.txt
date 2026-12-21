@@ -1,0 +1,15 @@
+Velvet V16 — local QA
+PASS JavaScript syntax: both inline scripts and service worker.
+PASS simulated DOM: existing 191 products, 23 categories, translations, filters, search, cart persistence, escaping, CSV formula protection.
+PASS simulated delayed connection: login required, typed fields retained, reconnect retry, offline disables checkout, submission lock.
+PASS simulated PWA: public shell cache/version, no sensitive API/auth/PDF caching, offline/wake fallback, install guidance Android/iPhone.
+PASS simulated admin: company owner guard, blocked other logged-in email, snapshot rendering, low/out/unknown semantics, archived filter,
+customer/supplier/history rendering, item/customer/supplier/stock form payloads, archive action, public live catalog reconciliation,
+Arabic and Spanish labels, no admin snapshot persisted to localStorage.
+SQL migration reviewed against V13 schema and V14 mail state. Transaction, owner-only RPCs, RLS, grants, old stock-write RPC revoked.
+TEST_STAGING_V16.sql provided for PostgreSQL assertions with rollback in staging (not executed here).
+LIMITATIONS: No PostgreSQL server or real mobile browser available in this environment. No actual Supabase auth/RLS or live Java/Docker
+build/redeploy/email test performed. V15 Java mail/PDF logic unchanged; Java version endpoint only updated. No live system changes.
+Inventory is aggregate available cases per SKU, with a storage location label. Alerts are in-app, not scheduled emails or push.
+
+V16.1 contact update: read both provided business card images directly; verified 615-878-3255, 714-804-8311, shared email Velvetusa@outlook.com. No personal names included. Added native tel:, mailto:, and Contact Us anchor links, responsive stacked contact section and translated labels. PWA cache marker updated. Existing JS syntax, simulated catalog, connection, admin and PWA tests passed. Real mobile/browser click and deployment not tested.

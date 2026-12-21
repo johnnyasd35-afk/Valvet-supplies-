@@ -2,9 +2,9 @@
 // Cache the public catalogue shell only. No configuration, tokens, customer data,
 // Supabase calls, order documents, API responses, or form submissions are cached.
 const CACHE_PREFIX = 'velvet-pwa-public-';
-const CACHE = CACHE_PREFIX + 'v15.0.1';
+const CACHE = CACHE_PREFIX + 'v16.1.0';
 const SHELL = '/index.html';
-const MARKER = '<!-- VELVET_PWA_SHELL_V15_0_1 -->';
+const MARKER = '<!-- VELVET_PWA_SHELL_V16_1_0 -->';
 const STATIC = new Set(['/manifest.webmanifest', '/velvet-icon-192.png', '/velvet-icon-512.png', '/velvet-icon-180.png', '/velvet-icon-maskable.png']);
 async function publicShell(response) {
   return response && response.ok
