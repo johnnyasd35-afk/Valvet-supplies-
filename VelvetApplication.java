@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.core.io.ByteArrayResource;
+import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.CacheControl;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
@@ -36,6 +37,15 @@ public class VelvetApplication {
   String url=env("SUPABASE_URL"),key=env("SUPABASE_PUBLIC_KEY");
   boolean mailReady=!env("SUPABASE_SERVICE_ROLE_KEY").isEmpty()&&(apiConfigured()||smtpConfigured());
   return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body("window.VELVET_CONFIG="+JSON.writeValueAsString(Map.of("url",url,"key",key,"mailConfigured",mailReady,"serverPdf",true))+";");
+ }
+ // PWA public static resources. No credentials are included.
+ @GetMapping(value="/manifest.webmanifest",produces="application/manifest+json")
+ public ResponseEntity<ClassPathResource> pwaManifest() {
+  return ResponseEntity.ok().cacheControl(CacheControl.noCache()).body(new ClassPathResource("static/manifest.webmanifest"));
+ }
+ @GetMapping(value="/sw.js",produces="application/javascript")
+ public ResponseEntity<ClassPathResource> pwaServiceWorker() {
+  return ResponseEntity.ok().cacheControl(CacheControl.noStore()).header("Service-Worker-Allowed","/").body(new ClassPathResource("static/sw.js"));
  }
  @GetMapping("/healthz") public Map<String,String> health(){return Map.of("status","ok","version","14");}
  static JsonNode rpc(String fn,Object payload) throws Exception {

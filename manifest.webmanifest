@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Velvet USA Trading",
+  "short_name": "Velvet",
+  "description": "Wholesale foodservice supplies and restaurant packaging. Browse products and submit business order requests.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fb",
+  "theme_color": "#0a233a",
+  "categories": ["business", "shopping"],
+  "icons": [
+    {"src": "/velvet-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/velvet-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/velvet-icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

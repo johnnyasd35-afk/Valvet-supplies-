@@ -1,0 +1,30 @@
+VELVET V15 PWA – QA
+Based on local V14.1 Flat Lite source. No deployed service or live database was modified.
+
+PASSED:
+- Existing real catalog JavaScript under a simulated DOM: 191 unique SKUs,
+  23 categories, English/Arabic/Spanish translations, RTL, search/filter,
+  quantity validation, persistence, bulk parsing and CSV sanitization.
+- Offline submission guard blocks the order RPC before any network action.
+- Existing embedded photos: 191 SKU mappings, 171 photo assets; inherited
+  count 136 exact supplier-description matches and 55 reference mappings.
+- PWA service worker simulated event/fetch/cache tests: validated shell,
+  public allowlist, version cleanup, offline navigation fallback, proxy
+  wake-up fallback, rejects invalid shell, excludes config/API/auth/query
+  requests and non-GETs.
+- PWA UI simulated Android/iOS install event/manual instructions, mobile nav
+  action wiring, offline indicator, reconnect, installed mode.
+- JS syntax checks for all scripts; manifest JSON and PNG dimensions.
+- Dockerfile source-level check: all copied assets present at the ZIP root.
+- ZIP CRC, expected root-level file list, no environment secrets included.
+
+NOT TESTED:
+- Real browser / Android / iPhone installation, visual screenshot/mobile
+  layout review, or actual network/cache behaviour in production browser.
+  Playwright available but browser executable absent (Chromium not installed).
+- Docker/Maven build and Java endpoints at runtime (no Maven/Docker executable).
+- Live Supabase authentication, manager role isolation, order submission,
+  email delivery/receipt, and PDF download. Existing backend retained;
+  additional Java handlers only serve the PWA manifest and worker.
+- Push notifications are not implemented.
+- Render Free may sleep; PWA does not make the Java server always-on.
