@@ -1,0 +1,17 @@
+VELVET V17.0 — QA / 21 December 2026
+PASS: JavaScript syntax (both inline scripts, service worker).
+PASS: existing isolated DOM/RPC tests, 191 original products, 23 categories, three languages, aliases, filter/cart/CSV protections, image-map counts.
+PASS: delayed connection, retry, login required, offline blocking, submit lock, order form preservation.
+PASS: owner guard, stock semantics, archive/restore, customer/supplier and stock RPC payloads, live catalog reconciliation and private snapshot not persisted.
+PASS: simulated service-worker caching, offline catalog, API/auth/PDF exclusion, new cache version, explicit activation message only.
+PASS: Chromium headless local website with mocked Supabase client and fake records, mobile viewports 320px, 390px, 430px and desktop 1280px.
+PASS: mobile bottom Search, Favorites, collapsible filters, add quantity, hidden submit when guest, memory-only contact draft, no private text in localStorage.
+PASS: non-owner cannot see Administration button; owner menu uses nine vertical rows, collapses on mobile, mobile table cards, pagination (30) and search, item edit form, status filter and customer detail expansion.
+PASS: report totals exclude cancelled quantities, customer ranks, CSV download and printable report popup with fake data.
+PASS: Arabic and Spanish layout/overflow checks, no JS page errors. Fixed modal close/language-change race detected in local browser test.
+PASS: Java source, PDF generator, Dockerfile, pom.xml and manifest are byte-for-byte identical to V16.1 (only index.html and sw.js need deploying).
+LIMITATIONS:
+- No actual production Supabase authentication, RLS, order submission, mail delivery, or Render deployment tested in this V17 turn.
+- Physical Android/iPhone/Safari and PWA update persistence between actual installed versions were not tested; browser and service-worker simulations passed.
+- Report Print / Save PDF uses the device print dialog (not server-generated report PDF; order PDF remains server-generated).
+- No new SQL. Barcode UPC mapping, upload storage, private purchase costs, global audit trail, cross-device favorites not included.

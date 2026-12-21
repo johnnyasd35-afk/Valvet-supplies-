@@ -2,9 +2,9 @@
 // Cache the public catalogue shell only. No configuration, tokens, customer data,
 // Supabase calls, order documents, API responses, or form submissions are cached.
 const CACHE_PREFIX = 'velvet-pwa-public-';
-const CACHE = CACHE_PREFIX + 'v16.1.0';
+const CACHE = CACHE_PREFIX + 'v17.0.0';
 const SHELL = '/index.html';
-const MARKER = '<!-- VELVET_PWA_SHELL_V16_1_0 -->';
+const MARKER = '<!-- VELVET_PWA_SHELL_V17_0_0 -->';
 const STATIC = new Set(['/manifest.webmanifest', '/velvet-icon-192.png', '/velvet-icon-512.png', '/velvet-icon-180.png', '/velvet-icon-maskable.png']);
 async function publicShell(response) {
   return response && response.ok
@@ -73,4 +73,9 @@ self.addEventListener('fetch', event => {
         status:503,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}
       });
   })());
+});
+
+// Activate only when a customer explicitly accepts the update outside an active order or admin form.
+self.addEventListener('message', event => {
+  if(event.data==='VELVET_ACTIVATE_UPDATE') event.waitUntil(self.skipWaiting());
 });

@@ -1,4 +1,4 @@
-<!doctype html><!-- VELVET_PWA_SHELL_V16_1_0 --><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Velvet USA Trading | Wholesale Foodservice Supplies & Packaging</title>
+<!doctype html><!-- VELVET_PWA_SHELL_V17_0_0 --><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Velvet USA Trading | Wholesale Foodservice Supplies & Packaging</title>
 <meta name="description" content="Velvet USA Trading restaurant and kitchen supply catalog: browse foodservice products and request wholesale orders.">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0a233a">
@@ -89,6 +89,138 @@ html[dir=rtl] .search-wrap input{border-radius:0 8px 8px 0}html[dir=rtl] .search
 .contact-glyph{display:grid;place-items:center;color:#e9c77d;border:1px solid #d5a84c;border-radius:50%;flex:0 0 35px;width:35px;height:35px;font-size:18px}
 .contact-email{grid-column:auto}
 @media(max-width:780px){#contact{scroll-margin-top:20px;padding:28px 0 34px}.contact-layout{grid-template-columns:minmax(0,1fr);gap:20px}.contact-nav{padding:9px 11px;font-size:12px}.contact-grid{grid-template-columns:minmax(0,1fr)}}
+/* V17 mobile-first: existing navy/gold brand, generous touch targets and compact vertical lists. */
+:root{--app-nav-h:72px;--touch:46px}
+html{overflow-x:clip}
+button,input,select,textarea,.contact-nav{min-height:var(--touch)}
+input[type=checkbox]{min-height:0;width:20px;height:20px;accent-color:var(--blue)}
+#modal{overscroll-behavior:contain}
+.modalhead{position:sticky;top:0;background:white;z-index:5;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:15px}
+.modalhead h2{min-width:0;overflow-wrap:anywhere}
+#modal.admin-mode{padding:18px;max-height:95dvh}
+.a-head{margin-bottom:12px}
+.a-layout{display:grid;grid-template-columns:minmax(175px,235px) minmax(0,1fr);gap:20px;align-items:start}
+.a-menu{min-width:0}
+.a-nav{display:flex;flex-direction:column;gap:5px;margin:0;padding:7px;border:1px solid #dce5ec;background:#f5f8fb;border-radius:13px}
+.a-nav button{display:flex;align-items:center;gap:11px;flex:none;width:100%;min-height:52px;text-align:start;padding:10px 12px;font-size:14px;line-height:1.3}
+.a-nav button.secondary{background:transparent}
+.a-nav button.secondary:hover{background:#e4edf5}
+.a-nav button[aria-pressed=true]{background:#0c3555;color:#fff}
+.a-nav .a-glyph{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:7px;background:#c7d6e660;font-size:18px;line-height:1;color:inherit}
+.a-nav .a-label{flex:1;overflow-wrap:anywhere}
+.a-nav .a-count{border-radius:99px;background:#f5d789;color:#533600;font-size:12px;padding:3px 7px}
+.a-menu-toggle{display:none}
+#accountContent{min-width:0}
+#accountContent h3{font-size:20px;margin-bottom:8px}
+.a-tools input,.a-tools select{min-width:0}
+.a-table{min-width:0}
+.a-table td button{min-height:40px}
+.a-table-scroll{overflow-x:auto}
+.a-table td,.a-table th{max-width:300px}
+.a-pager{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:12px 0}
+.a-pager button{min-width:46px}
+.a-report-list{list-style:none;padding:0;display:grid;gap:9px;margin:10px 0 22px}
+.a-report-list li{background:#f5f8fb;border:1px solid var(--line);padding:12px;border-radius:10px;display:flex;gap:12px;align-items:center;justify-content:space-between;overflow-wrap:anywhere}
+.a-report-list b{white-space:nowrap}
+.a-report-list span{min-width:0}
+.a-report-list small{display:block}
+.a-report-count{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0 22px}
+.a-report-count div{background:#f1f6fa;padding:12px;border-radius:9px;border:1px solid var(--line)}
+.a-report-count strong{display:block;font-size:23px;color:var(--blue)}
+.a-report-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:12px 0}
+.a-report-tools label{flex:1;min-width:135px}
+.a-report-tools select{margin-top:4px}
+.ordercard .order-reference{overflow-wrap:anywhere;min-width:0;font-size:13px}
+.ordercard .order-state{display:inline-block;border-radius:20px;background:#e5eef6;color:#123d59;font-weight:700;padding:5px 10px}
+.ordercard .order-state.cancelled{background:#fbe4e3;color:#972e25}
+.ordercard .order-state.delivered{background:#e4f5ee;color:#186447}
+.ordercard .order-info{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.ordercard summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--blue);min-height:44px}
+.ordercard .order-data{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:8px 0;overflow-wrap:anywhere}
+.order-data p{white-space:pre-wrap}
+.ordercard .row>select{flex:1;min-width:0}
+.filters-toggle{display:none}
+.mobile-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.mobile-shortcuts button{border:1px solid var(--line);background:#fff;color:var(--navy);flex:1 1 auto}
+.search-wrap input{min-width:0}
+.pwa-bottom{grid-template-columns:repeat(5,minmax(0,1fr))}
+img{max-width:100%}
+@media(max-width:820px){
+ .a-layout{display:block}
+ .a-menu{margin-bottom:14px}
+ .a-menu-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:start;background:#0a233a;color:#fff;margin-bottom:7px}
+ .a-menu-toggle .a-menu-title{flex:1}
+ .a-nav{padding:5px}
+ .a-nav.menu-collapsed{display:none}
+ .a-nav button{min-height:54px;font-size:15px}
+ .a-nav .a-glyph{width:35px;height:35px;font-size:19px}
+ .a-table-scroll{border:0;overflow:visible;margin-bottom:0}
+ .a-table,.a-table tbody,.a-table tr,.a-table td{display:block;width:100%;min-width:0;max-width:none}
+ .a-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .a-table tr{border:1px solid #dce5ed;border-radius:12px;padding:10px;margin-bottom:9px;background:#fff!important}
+ .a-table td{display:grid;grid-template-columns:minmax(90px,34%) minmax(0,1fr);align-items:start;gap:8px;border-bottom:1px solid #eef2f5;padding:8px 3px;font-size:14px;overflow-wrap:anywhere}
+ .a-table td::before{content:attr(data-label);color:#536b79;font-weight:650;font-size:12px;line-height:1.5}
+ .a-table td:last-child{border:0}
+ .a-table td.a-actions{display:flex;gap:6px;flex-wrap:wrap;padding-top:10px}
+ .a-table td.a-actions::before{display:none}
+ .a-actions .a-cell{display:flex;gap:6px;flex-wrap:wrap;width:100%}.a-actions .a-cell>button{flex:1 1 100px;font-size:14px}
+ .a-cell{min-width:0}
+ .a-tools>select{flex:1 1 120px;max-width:none}
+ .a-tools>input{flex:1 1 100%}
+ .a-tools>button{flex:1 1 100px}
+ .a-pager button{flex:1}
+ .a-form .buttonrow button{flex:1}
+ .a-head>div{width:100%}.a-head>div>button{flex:1}
+}
+@media(max-width:720px){
+ .shell{width:94%}
+ .nav .shell{gap:7px;padding-block:9px}
+ .search-wrap{order:-1;min-width:100%}
+ .nav button,.contact-nav{font-size:13px;min-height:44px}
+ .top .row{gap:5px;flex-wrap:wrap}
+ .top select,.top button{min-height:44px}
+ .intro h1{font-size:clamp(23px,6vw,32px)}
+ .filters{padding:10px;margin-bottom:10px}
+ .filters h2{display:none}
+ .filters-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;background:#e8f0f7;color:#123650;text-align:start;font-size:15px}
+ .filters:not(.filters-open) .filter-fields{display:none}
+ .filter-fields{padding:6px 4px}
+ .toolbar{gap:6px}.toolbar h2{flex-basis:100%}
+ .toolbar select{flex:1;max-width:100%}
+ .pwa-bottom{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .pwa-bottom button{font-size:10px;min-height:57px;padding:4px 1px}
+ .pwa-icon{font-size:22px}
+ .product .qty button,.product .qty input{min-height:44px}
+ .product .qty button{min-width:36px;padding:6px}
+ .product .qty input{font-size:16px}
+ .product .actions{align-items:center;gap:7px}
+ .product .actions button{flex:1;width:100%;min-height:44px}
+ .product .actions label{font-size:12px}
+ .product .fav{min-height:44px;min-width:44px}
+ .listmode .product{grid-template-columns:90px minmax(0,1fr)}
+ .listmode .photo{height:110px}
+ input,select,textarea{font-size:16px}
+ #modal,#modal.admin-mode{width:100%;max-width:100%;max-height:100dvh;height:100dvh;max-height:100dvh;margin:0;padding:0 13px calc(16px + env(safe-area-inset-bottom,0px));border-radius:0}
+ .modalhead{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+ .modal .fields{grid-template-columns:minmax(0,1fr)}
+ .modal .buttonrow>button{flex:1 1 125px}
+ .orderline{grid-template-columns:minmax(0,1fr) 70px;gap:6px}
+ .orderline>button{grid-column:2;padding:8px;min-width:0;font-size:12px}
+ .orderline strong{font-size:14px}
+ .ordercard{padding:11px}
+ .ordercard .row{flex-wrap:wrap;gap:6px}
+ .ordercard .row>select{min-width:130px}
+ #orderSubmit{flex-basis:100%;font-size:16px;min-height:52px}
+ .pwa-install{flex-wrap:wrap}
+ .pwa-install button{min-height:44px}
+}
+@media(max-width:360px){
+ .grid:not(.listmode){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .product .qty button{min-width:30px}
+ .product .qty input{width:40px}
+ .a-table td{grid-template-columns:minmax(75px,31%) minmax(0,1fr)}
+}
+
 </style>
 </head>
 <body><div class="top"><div class="shell"><div class="brandtext"><b>Velvet USA Trading</b> · <span data-t="tag"></span></div><div class="row"><select id="language" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="es">Español</option></select><button id="accountBtn" data-t="account"></button><button id="cartBtn"><span data-t="cart"></span> (<span id="cartCount">0</span>)</button></div></div></div>
@@ -100,13 +232,15 @@ html[dir=rtl] .search-wrap input{border-radius:0 8px 8px 0}html[dir=rtl] .search
   <button id="pwaInstallBtn" type="button" data-t="pwaInstall" aria-controls="pwaInstallHelp" aria-expanded="false"></button>
 </section>
 <p id="pwaInstallHelp" class="pwa-install-help" hidden role="status"></p>
+<div id="pwaUpdatePanel" class="pwa-network" hidden role="status"><span data-t="updateAvailable"></span><button type="button" id="pwaUpdateBtn" data-t="updateNow"></button></div>
 <div id="pwaOfflinePanel" class="pwa-network" hidden role="status"><span id="pwaOfflineText" data-t="pwaOffline"></span><button type="button" id="pwaReconnect" class="secondary" data-t="pwaRetry" hidden></button></div>
 <div class="stats"><div class="stat"><b id="productCount">191</b><small data-t="products"></small></div><div class="stat"><b id="categoryCount">23</b><small data-t="departments"></small></div><div class="stat"><b>✓</b><small data-t="caseorder"></small></div></div>
 <p id="connection" class="notice" hidden data-t="offline"></p><section class="section"><h2 data-t="quickPick"></h2><div class="quicklinks"><button id="quick2"><strong data-t="quick"></strong><small>SKU</small></button><button id="bulkBtn"><strong data-t="bulk"></strong><small>CSV / SKU</small></button><button id="calc2"><strong data-t="calculator"></strong><small data-t="caseorder"></small></button></div></section><section class="section"><h2 data-t="business"></h2><div id="needs" class="chips"></div></section><section class="section"><div class="row"><h2 data-t="shop"></h2><button class="ghost" id="deptToggle" data-t="allDepts"></button></div><div class="deptgrid" id="departments"></div></section>
-<section class="section"><div class="row"><h2 data-t="featured"></h2><button class="ghost" id="showAllBtn" data-t="allItems"></button></div><div id="featured" class="feature-grid"></div></section><div class="workspace" id="catalog"><aside class="filters"><h2 data-t="filter"></h2><label class="field"><span data-t="category"></span><select id="category"></select></label><label class="field"><span data-t="color"></span><select id="color"></select></label><label class="field"><span data-t="material"></span><select id="material"></select></label><label class="field"><span data-t="size"></span><input id="size" placeholder="16 oz / 9”"></label><label class="field check"><input type="checkbox" id="saved"><span data-t="saved"></span></label><label class="field check"><input type="checkbox" id="chosen"><span data-t="selected"></span></label><button class="secondary" id="reset" data-t="reset"></button></aside><section><div class="toolbar"><h2 data-t="products"></h2><select id="sort"><option value="default" data-t="default"></option><option value="az" data-t="az"></option><option value="za" data-t="za"></option></select><button id="view" data-t="list"></button><button id="compare"><span data-t="compare"></span> (<span id="compareCount">0</span>)</button></div><p class="muted" id="results" role="status"></p><div class="grid" id="products"></div><button id="more" data-t="more"></button><p class="muted" data-t="assetNotice"></p></section></div></main>
+<section class="section"><div class="row"><h2 data-t="featured"></h2><button class="ghost" id="showAllBtn" data-t="allItems"></button></div><div id="featured" class="feature-grid"></div></section><div class="mobile-shortcuts"><button type="button" id="fastFavorites" data-t="favoritesShort"></button><button type="button" id="fastReorder" data-t="myorders"></button><button type="button" id="fastQuick" data-t="quick"></button></div><div class="workspace" id="catalog"><aside class="filters" id="filtersPanel"><h2 data-t="filter"></h2><button type="button" id="filterToggle" class="filters-toggle" aria-controls="filterFields" aria-expanded="false"><span data-t="filter"></span><span aria-hidden="true">⌄</span></button><div id="filterFields" class="filter-fields"><label class="field"><span data-t="category"></span><select id="category"></select></label><label class="field"><span data-t="color"></span><select id="color"></select></label><label class="field"><span data-t="material"></span><select id="material"></select></label><label class="field"><span data-t="size"></span><input id="size" placeholder="16 oz / 9”"></label><label class="field check"><input type="checkbox" id="saved"><span data-t="saved"></span></label><label class="field check"><input type="checkbox" id="chosen"><span data-t="selected"></span></label><button class="secondary" id="reset" data-t="reset"></button></div></aside><section><div class="toolbar"><h2 data-t="products"></h2><select id="sort"><option value="default" data-t="default"></option><option value="az" data-t="az"></option><option value="za" data-t="za"></option></select><button id="view" data-t="list"></button><button id="compare"><span data-t="compare"></span> (<span id="compareCount">0</span>)</button></div><p class="muted" id="results" role="status"></p><div class="grid" id="products"></div><button id="more" data-t="more"></button><p class="muted" data-t="assetNotice"></p></section></div></main>
 <button class="sticky" id="sticky"><span data-t="cart"></span> (<span id="stickyCount">0</span>)</button><nav id="pwaBottom" class="pwa-bottom" data-pwa-label="pwaNavLabel">
   <button type="button" id="pwaHome"><span class="pwa-icon" aria-hidden="true">⌂</span><span class="pwa-label" data-t="pwaHome"></span></button>
   <button type="button" id="pwaCatalog"><span class="pwa-icon" aria-hidden="true">▦</span><span class="pwa-label" data-t="pwaCatalog"></span></button>
+  <button type="button" id="pwaSearch"><span class="pwa-icon" aria-hidden="true">⌕</span><span class="pwa-label" data-t="pwaSearch"></span></button>
   <button type="button" id="pwaCart"><span class="pwa-icon" aria-hidden="true">▤</span><span class="pwa-label"><span data-t="pwaOrder"></span> <b id="pwaCartCount" class="pwa-cart-badge">0</b></span></button>
   <button type="button" id="pwaAccount"><span class="pwa-icon" aria-hidden="true">●</span><span class="pwa-label" data-t="pwaAccount"></span></button>
 </nav><footer class="footer" id="contact" aria-labelledby="contactCompany">
@@ -114,7 +248,7 @@ html[dir=rtl] .search-wrap input{border-radius:0 8px 8px 0}html[dir=rtl] .search
     <div class="contact-intro">
       <h2 id="contactCompany">Velvet USA Trading</h2>
       <p data-t="contactBusiness">Restaurant &amp; kitchen supplies distributor</p>
-      <small data-t="footer"></small>
+      <small data-t="footer"></small><small class="muted" style="margin-top:8px">V17.0</small>
     </div>
     <section class="contact-details" aria-labelledby="contactHeading">
       <h3 id="contactHeading" data-t="contactUs">Contact Us</h3>
@@ -3013,6 +3147,8 @@ let serverConnecting=true,connectionTask=null,orderSubmitting=false,autoRetryTim
 Object.assign(UI.en,{contactUs:'Contact Us',contactPhone:'Phone',contactEmail:'Email',contactBusiness:'Restaurant & kitchen supplies distributor'});
 Object.assign(UI.ar,{contactUs:'تواصل معنا',contactPhone:'الهاتف',contactEmail:'البريد الإلكتروني',contactBusiness:'موزع مستلزمات المطاعم والمطابخ'});
 Object.assign(UI.es,{contactUs:'Contáctenos',contactPhone:'Teléfono',contactEmail:'Correo electrónico',contactBusiness:'Distribuidor de suministros para restaurantes y cocinas'});
+for (const [locale,dict] of Object.entries({"en": {"favoritesShort": "★ Favorites", "pwaSearch": "Search", "orderLines": "Order items", "orderDetails": "Customer details", "casesShort": "Cases", "orderRef": "Order reference", "orderDraft": "Your selections are saved on this device. Contact fields are kept only while this page is open."}, "ar": {"favoritesShort": "★ المفضلة", "pwaSearch": "بحث", "orderLines": "أصناف الطلب", "orderDetails": "بيانات العميل", "casesShort": "كراتين", "orderRef": "مرجع الطلب", "orderDraft": "يتم حفظ الأصناف والكميات على الجهاز. تبقى بيانات التواصل في الذاكرة أثناء فتح الصفحة فقط."}, "es": {"favoritesShort": "★ Favoritos", "pwaSearch": "Buscar", "orderLines": "Artículos del pedido", "orderDetails": "Datos del cliente", "casesShort": "Cajas", "orderRef": "Referencia del pedido", "orderDraft": "Las selecciones se guardan en este dispositivo. Los datos de contacto se conservan solo mientras la página está abierta."}})) Object.assign(UI[locale],dict);
+for(const [locale,dict] of Object.entries({"en": {"updateAvailable": "A new Velvet version is ready. Your selected quantities will be kept.", "updateNow": "Update app", "updateConfirm": "Reload Velvet now? Selected quantities stay saved, but contact fields may need to be entered again."}, "ar": {"updateAvailable": "نسخة Velvet جديدة جاهزة. سيتم الاحتفاظ بالأصناف والكميات المختارة.", "updateNow": "تحديث التطبيق", "updateConfirm": "تحديث Velvet الآن؟ ستبقى الكميات محفوظة، لكن قد تحتاج إلى كتابة بيانات التواصل مرة أخرى."}, "es": {"updateAvailable": "Hay una nueva versión de Velvet. Se conservan las cantidades seleccionadas.", "updateNow": "Actualizar app", "updateConfirm": "¿Actualizar Velvet ahora? Se guardan las cantidades, pero quizá debas volver a introducir los datos de contacto."}})) Object.assign(UI[locale],dict);
 const categoryLabels=new Map(CATALOG.map(p=>[p.category,p.categoryLabel]));
 let catalog=CATALOG.slice(), bySKU=new Map(catalog.map(p=>[p.sku,p])), categories=[...new Set(catalog.map(p=>p.category))], catalogReady=false, catalogTask=null;
 const catLabel=c=>categoryLabels.get(c)?.[lang]??c;
@@ -3022,7 +3158,7 @@ const labels={Black:['أسود','Negro'],White:['أبيض','Blanco'],Clear:['ش�
 const needs={takeout:['Hinged','Takeout','Bags','Deli Containers','Portion Cups'],coffee:['Cups','Cup Carrier','Straws'],dining:['Plates','Utensils','Napkins','Food Trays','Aluminum'],kitchen:['Gloves','Stretch Wrap','Aluminum','Deli Sandwich'],cleaning:['Janitorial','Gloves','Napkins']};
 const normalize=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f]/g,'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[“”]/g,'"').replace(/\s+/g,' ').trim();
 const aliases={forks:'fork',fork:'fork',cups:'cup',cup:'cup',knives:'kniv',knife:'kniv',spoons:'spoon',spoon:'spoon',containers:'container',container:'container',lids:'lid',lid:'lid',guantes:'guante',vasos:'vaso','اكواب':'كوب','قفازات':'قفاز',clamshell:'hinged',takeaway:'takeout',styrofoam:'foam',polystyrene:'ps',polypropylene:'pp',sauce:'portion'};
-function matches(p,query){const hay=normalize(Object.values(p.name).join(' ')+ ' '+Object.values(p.categoryLabel).join(' ')+' '+p.sku);return normalize(query).split(/\s+/).filter(Boolean).every(w=>hay.includes(w)||(aliases[w]&&hay.includes(aliases[w])));}
+function matches(p,query){const compactUnits=v=>normalize(v).replace(/(\d)\s+(oz|mm|ml|lb|ct)\b/g,'$1$2');const hay=compactUnits(Object.values(p.name).join(' ')+ ' '+Object.values(p.categoryLabel).join(' ')+' '+p.sku);return compactUnits(query).split(/\s+/).filter(Boolean).every(w=>hay.includes(w)||(aliases[w]&&hay.includes(aliases[w])));}
 const q=(id)=>cart[id]||0, selected=()=>catalog.filter(p=>q(p.sku)>0), total=()=>selected().reduce((a,p)=>a+q(p.sku),0), persist=()=>{store('velvet13-cart',cart);store('velvet13-favorites',[...fav])};
 function statusMsg(k){$('modalStatus').textContent=t(k)}
 function statusOf(s){return t(String(s??'Pending').toLowerCase())}
@@ -3033,25 +3169,27 @@ function opts(id,values,display){const old=$(id).value;$(id).innerHTML='<option 
 function localize(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';$('language').value=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));$('suggestions').hidden=true;$('language').setAttribute('aria-label',t('language'));opts('category',categories,catLabel);opts('color',['Black','White','Clear','Natural','Kraft','Brown'],label);opts('material',['PP','PET','PS','Foam','Paper','Bagasse','Aluminum','Nitrile','Vinyl','Bamboo'],label);renderDepartments();render();if(mode)reopen()}
 function renderDepartments(){const cats=allDepts?categories:categories.slice(0,12);$('departments').innerHTML=cats.map(c=>{const p=catalog.find(p=>p.category===c&&PHOTO_MAP[p.sku]?.kind==='exact')||catalog.find(p=>p.category===c);return '<button data-category="'+esc(c)+'">'+thumb(p,'')+'<b>'+esc(catLabel(c))+'</b><small>'+catalog.filter(p=>p.category===c).length+' '+esc(t('products'))+'</small></button>'}).join('');$('deptToggle').textContent=t(allDepts?'fewer':'allDepts');$('needs').innerHTML=Object.keys(needs).map(k=>'<button data-need="'+k+'" class="'+(need===k?'active':'')+'">'+esc(t(k))+'</button>').join('');const featured=['VT-0068','VT-0163','VT-0023','VT-0001','VT-0133','VT-0145'].filter(id=>bySKU.has(id));$('featured').innerHTML=featured.map(id=>{const p=bySKU.get(id);return '<button data-act="details" data-id="'+id+'">'+thumb(p,'')+'<strong>'+esc(p.name[lang])+'</strong><small>'+id+'</small></button>'}).join('')}
 function asset(p){const map=PHOTO_MAP[p.sku];const uploaded=photos.get(p.sku);return {url:uploaded||(map&&PHOTO_FILES[map.file])||'',kind:uploaded?'exact':map?.kind||'missing',map:uploaded?null:map}}
-function thumb(p,alt){if(!p)return '';const a=asset(p);return a.url?'<img loading="lazy" referrerpolicy="no-referrer" src="'+esc(a.url)+'" alt="'+esc(alt??p.name[lang])+'">':''}
+function thumb(p,alt){if(!p)return '';const a=asset(p);return a.url?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(a.url)+'" alt="'+esc(alt??p.name[lang])+'">':''}
 function photo(p){const a=asset(p);return a.url?'<div class="photo '+(a.kind==='reference'?'reference':'exact')+'">'+thumb(p,p.name[lang])+'<span class="photo-label">'+esc(t(a.kind==='reference'?'photoReference':'photoExact'))+'</span></div>':'<div class="photo"><div class="placeholder"><small>'+esc(t('photoFallback'))+'</small></div></div>'}
 function countStock(p){return stock.has(p.sku)&&stock.get(p.sku)!==null? (stock.get(p.sku)>0?t('inStock'):t('outStock')):t('noStock')}
 function render(){$('productCount').textContent=catalog.length;$('categoryCount').textContent=categories.length;let rows=catalog.filter(p=>matches(p,$('search').value)&&(!$('category').value||p.category===$('category').value)&&(!$('color').value||new RegExp('\\b'+$('color').value+'\\b','i').test(p.name.en))&&(!$('material').value||new RegExp('\\b'+$('material').value+'\\b','i').test(p.name.en))&&(!$('size').value||normalize(p.name.en).replace(/\s/g,'').includes(normalize($('size').value).replace(/\s/g,'')))&&(!$('saved').checked||fav.has(p.sku))&&(!$('chosen').checked||q(p.sku)>0)&&(!need||needs[need].some(x=>p.category.includes(x))));
 if($('sort').value!=='default')rows.sort((a,b)=>a.name[lang].localeCompare(b.name[lang],lang)*($('sort').value==='az'?1:-1));$('products').classList.toggle('listmode',listMode);$('results').textContent=rows.length+' / '+catalog.length+' · '+t('matches');
 $('products').innerHTML=rows.slice(0,limit).map(p=>'<article class="product">'+photo(p)+'<div class="row"><small dir="ltr">'+p.sku+'</small><button class="fav" data-act="fav" data-id="'+p.sku+'" aria-label="'+esc(t('saved'))+'" aria-pressed="'+fav.has(p.sku)+'">'+(fav.has(p.sku)?'★':'☆')+'</button></div><h3>'+esc(p.name[lang])+'</h3><div class="meta">'+esc(catLabel(p.category))+' · '+esc(countStock(p))+'</div><div class="qty"><button class="secondary" data-act="minus" data-id="'+p.sku+'" aria-label="-">−</button><input type="number" min="0" max="9999" value="'+q(p.sku)+'" data-qty="'+p.sku+'" aria-label="'+esc(t('qty'))+'"><button data-act="plus" data-id="'+p.sku+'" aria-label="+">+</button><small>'+esc(t('case'))+'</small></div><div class="actions"><button class="secondary" data-act="details" data-id="'+p.sku+'">'+esc(t('details'))+'</button><label><input type="checkbox" data-cmp="'+p.sku+'" '+(cmp.has(p.sku)?'checked':'')+'> '+esc(t('compare'))+'</label></div></article>').join('')||'<div class="empty">'+esc(t('empty'))+'</div>';
 $('more').hidden=limit>=rows.length;$('cartCount').textContent=$('stickyCount').textContent=$('pwaCartCount').textContent=total();$('compareCount').textContent=cmp.size;renderDepartments()}
-function show(which,title,html){if(mode==='admin'&&which!=='admin')wipeAdmin();$('modal').classList.toggle('admin-mode',which==='admin');mode=which;$('modalTitle').textContent=t(title);$('modalBody').innerHTML=html;$('modalStatus').textContent='';if(!$('modal').open)$('modal').showModal()}
+let orderDraft={};
+function keepOrderDraft(){if(mode==='cart'&&$('orderForm')){try{orderDraft=Object.fromEntries(new FormData($('orderForm')))}catch{}}}
+function show(which,title,html){if(which!=='receipt')keepOrderDraft();if(mode==='admin'&&which!=='admin')wipeAdmin();$('modal').classList.toggle('admin-mode',which==='admin');mode=which;$('modalTitle').textContent=t(title);$('modalBody').innerHTML=html;$('modalStatus').textContent='';if(!$('modal').open)$('modal').showModal()}
 function details(id){const p=bySKU.get(id);if(!p)return;const a=asset(p),other=catalog.filter(x=>x.category===p.category&&x.sku!==id).slice(0,4);show('detail','details',photo(p)+'<h2>'+esc(p.name[lang])+'</h2><p>'+id+' · '+esc(catLabel(p.category))+'</p><p>'+esc(countStock(p))+'</p>'+(a.kind==='reference'?'<p class="notice">'+esc(t('photoReferenceHelp'))+'</p>':'')+(a.map?'<p class="photo-source"><a href="'+esc(a.map.page)+'" target="_blank" rel="noopener noreferrer">'+esc(t('sourceListing'))+' — '+esc(a.map.source)+'</a></p>':'')+'<div class="buttonrow"><button data-act="plus" data-id="'+id+'">'+esc(t('add'))+'</button><button class="secondary" data-act="caseCalc" data-id="'+id+'">'+esc(t('caseCalc'))+'</button></div><p class="muted">'+esc(t('footer'))+'</p><h3>'+esc(t('related'))+'</h3><div class="grid">'+other.map(x=>'<button class="secondary" data-act="details" data-id="'+x.sku+'">'+esc(x.name[lang])+'</button>').join('')+'</div>');$('modalBody').dataset.detail=id}
 function compare(){if(cmp.size<2){show('compare','compare','<p>'+esc(t('compareMin'))+'</p>');return}show('compare','compare','<div class="grid">'+catalog.filter(p=>cmp.has(p.sku)).map(p=>'<article class="product">'+photo(p)+'<strong>'+esc(p.name[lang])+'</strong><small>'+p.sku+'</small><p>'+esc(countStock(p))+'</p><button data-act="plus" data-id="'+p.sku+'">'+esc(t('add'))+'</button></article>').join('')+'</div>')}
 function field(k,type='text',required=true,value=''){return '<label class="field">'+esc(t(k))+'<input name="'+k+'" type="'+type+'" '+(required?'required':'')+' value="'+esc(value)+'" '+(type==='password'?'minlength="8" autocomplete="new-password"':'')+' maxlength="300"></label>'}
 function textarea(k,req=false,value=''){return '<label class="field">'+esc(t(k))+'<textarea name="'+k+'" '+(req?'required':'')+' maxlength="1000">'+esc(value)+'</textarea></label>'}
-function renderCart(){const existing=$('orderForm')?Object.fromEntries(new FormData($('orderForm'))):{};$('modalBody').innerHTML=selected().map(p=>'<div class="orderline"><div><strong>'+esc(p.name[lang])+'</strong><br><small>'+p.sku+'</small></div><input type="number" min="0" max="9999" data-qty="'+p.sku+'" value="'+q(p.sku)+'" aria-label="'+esc(t('qty'))+'"><button class="secondary" data-act="remove" data-id="'+p.sku+'">'+esc(t('remove'))+'</button></div>').join('')||'<p>'+esc(t('emptyCart'))+'</p>';
-$('modalBody').insertAdjacentHTML('beforeend','<p class="row"><strong>'+esc(t('total'))+'</strong><strong>'+total()+'</strong></p><div class="buttonrow"><button data-act="export" class="secondary">'+esc(t('export'))+'</button><button type="button" data-act="printDraft" class="secondary">'+esc(t('printDraft'))+'</button><button data-act="clear" class="secondary">'+esc(t('clear'))+'</button></div><form id="orderForm"><div class="fields">'+field('name','text',true,existing.name)+field('company','text',true,existing.company)+field('email','email',true,user?.email??existing.email)+field('phone','tel',false,existing.phone)+'</div>'+textarea('address',true,existing.address)+textarea('notes',false,existing.notes)+ '<p class="notice" id="orderConnectionStatus" role="status"></p><div class="buttonrow"><button id="orderSubmit" type="submit" disabled>'+esc(t('submit'))+'</button><button id="orderSignIn" type="button" data-act="account" hidden>'+esc(t('signin'))+'</button><button id="orderRetry" type="button" data-act="retryConnection" class="secondary" hidden>'+esc(t('pwaRetry'))+'</button></div></form>');$('orderForm').onsubmit=submitOrder;refreshConnectionUI()}
+function renderCart(){const existing=$('orderForm')?Object.fromEntries(new FormData($('orderForm'))):orderDraft;$('modalBody').innerHTML=selected().map(p=>'<div class="orderline"><div><strong>'+esc(p.name[lang])+'</strong><br><small>'+p.sku+'</small></div><input type="number" min="0" max="9999" data-qty="'+p.sku+'" value="'+q(p.sku)+'" aria-label="'+esc(t('qty'))+'"><button class="secondary" data-act="remove" data-id="'+p.sku+'">'+esc(t('remove'))+'</button></div>').join('')||'<p>'+esc(t('emptyCart'))+'</p>';
+$('modalBody').insertAdjacentHTML('beforeend','<p class="row"><strong>'+esc(t('total'))+'</strong><strong>'+total()+'</strong></p><div class="buttonrow"><button data-act="export" class="secondary">'+esc(t('export'))+'</button><button type="button" data-act="printDraft" class="secondary">'+esc(t('printDraft'))+'</button><button data-act="clear" class="secondary">'+esc(t('clear'))+'</button></div><p class="muted">'+esc(t('orderDraft'))+'</p><form id="orderForm"><div class="fields">'+field('name','text',true,existing.name)+field('company','text',true,existing.company)+field('email','email',true,user?.email??existing.email)+field('phone','tel',false,existing.phone)+'</div>'+textarea('address',true,existing.address)+textarea('notes',false,existing.notes)+ '<p class="notice" id="orderConnectionStatus" role="status"></p><div class="buttonrow"><button id="orderSubmit" type="submit" disabled>'+esc(t('submit'))+'</button><button id="orderSignIn" type="button" data-act="account" hidden>'+esc(t('signin'))+'</button><button id="orderRetry" type="button" data-act="retryConnection" class="secondary" hidden>'+esc(t('pwaRetry'))+'</button></div></form>');$('orderForm').onsubmit=submitOrder;refreshConnectionUI()}
 function openCart(){show('cart','cart','');renderCart()}
 function csvVal(x){let s=String(x??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 function download(name,rows){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(csvVal).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function exportCart(){download('Velvet-order.csv',[[t('sku'),t('products'),t('qty')],...selected().map(p=>[p.sku,p.name[lang],q(p.sku)])])}
-async function submitOrder(e){e.preventDefault();if(window.navigator?.onLine===false||serverConnecting||orderSubmitting||!db||!user||!catalogReady||!total())return;const form=e.target, customer=Object.fromEntries(new FormData(form));customer.email=user.email;const items=selected().map(p=>({sku:p.sku,qty:q(p.sku)}));const btn=form.querySelector('[type=submit]');orderSubmitting=true;btn.disabled=true;statusMsg('loading');try{const {data,error}=await db.rpc('velvet13_submit_order',{p_customer:customer,p_items:items});if(error)throw error;lastOrder={id:data,customer,items};cart={};persist();render();receipt(data);}catch{statusMsg('error')}finally{orderSubmitting=false;refreshConnectionUI()}}
+async function submitOrder(e){e.preventDefault();if(window.navigator?.onLine===false||serverConnecting||orderSubmitting||!db||!user||!catalogReady||!total())return;const form=e.target, customer=Object.fromEntries(new FormData(form));customer.email=user.email;const items=selected().map(p=>({sku:p.sku,qty:q(p.sku)}));const btn=form.querySelector('[type=submit]');orderSubmitting=true;btn.disabled=true;statusMsg('loading');try{const {data,error}=await db.rpc('velvet13_submit_order',{p_customer:customer,p_items:items});if(error)throw error;lastOrder={id:data,customer,items};orderDraft={};cart={};persist();render();receipt(data);}catch{statusMsg('error')}finally{orderSubmitting=false;refreshConnectionUI()}}
 function quick(){show('quick','quick','<form id="quickForm"><label class="field">'+esc(t('chooseSKU'))+'<input name="sku" required list="skus" placeholder="VT-0001"><datalist id="skus">'+catalog.map(p=>'<option value="'+p.sku+'">'+esc(p.name[lang])+'</option>').join('')+'</datalist></label><label class="field">'+esc(t('qty'))+'<input name="qty" type="number" min="1" max="9999" required value="1"></label><button>'+esc(t('add'))+'</button></form>');$('quickForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),id=String(f.get('sku')).toUpperCase().trim();if(!bySKU.has(id))return statusMsg('invalid');setQty(id,q(id)+Number(f.get('qty')));statusMsg('savedOk')}}
 function packCount(p){if(!p||p.sku==='VT-0090')return '';const raw=p.pack||'';const m=raw.match(/^([0-9,]+)/);return m?String(Number(m[1].replaceAll(',',''))):''}
 function calculator(id){const p=bySKU.get(id);show('calculator','calculator','<form id="calcForm">'+(p?'<p><b>'+esc(p.name[lang])+'</b></p>':'')+'<label class="field">'+esc(t('units'))+'<input name="units" type="number" min="1" max="1000000000" required></label><label class="field">'+esc(t('packsize'))+'<input name="pack" type="number" min="1" max="10000000" required value="'+esc(packCount(p))+'"></label><button>'+esc(t('calculate'))+'</button></form><p id="calcResult" class="status"></p>');$('calcForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),count=Math.ceil(Number(f.get('units'))/Number(f.get('pack')));$('calcResult').textContent=t('result')+': '+count;if(p&&count<=9999){const b=document.createElement('button');b.textContent=t('add');b.onclick=()=>{setQty(id,q(id)+count);statusMsg('bulkDone')};$('calcResult').appendChild(b)}}}
@@ -3099,7 +3237,7 @@ function refreshConnectionUI(){
 async function syncUser(){
  const client=db;if(!client)return;
  const {data}=await client.auth.getUser();if(db!==client)return;
- user=data?.user??null;isOwner=false;
+ if(user&&user.id!==data?.user?.id)orderDraft={};user=data?.user??null;isOwner=false;
  if(user){
   const loggedIn=user.id;
   const {data}=await client.from('owners').select('id').eq('id',loggedIn).maybeSingle();
@@ -3121,7 +3259,12 @@ async function openAccount(){
 }
 async function getOrders(owner=false){const all=[];for(let offset=0;;offset+=250){let req=db.from('orders').select('id,customer_id,created_at,customer,items,status').order('created_at',{ascending:false}).order('id',{ascending:false}).range(offset,offset+249);if(!owner)req=req.eq('customer_id',user.id);const {data,error}=await req;if(error)throw error;all.push(...(data||[]));if(!data||data.length<250)return all;}}
 function itemName(item){const p=bySKU.get(item.sku);return item.name&&p?.name.en!==item.name?item.name:p?.name[lang]??item.name??item.sku}
-function orderCards(rows,admin){return rows.map(o=>'<article class="ordercard"><div class="row"><b dir="ltr">'+esc(o.id)+'</b><small>'+esc(new Date(o.created_at).toLocaleDateString(lang))+'</small></div><p>'+esc(statusOf(o.status))+'</p>'+(admin?'<p>'+esc(o.customer?.name)+' · '+esc(o.customer?.company)+' · '+esc(o.customer?.email)+' · '+esc(o.customer?.phone)+'</p><p>'+esc(o.customer?.address)+' · '+esc(o.customer?.notes)+'</p>':'')+'<ul>'+((Array.isArray(o.items)?o.items:[]).map(i=>'<li>'+esc(itemName(i))+' × '+esc(i.qty??i.quantity??0)+'</li>').join(''))+'</ul><div class="buttonrow"><button class="secondary" data-act="orderPdf" data-id="'+esc(o.id)+'">'+esc(t('downloadPdf'))+'</button><button class="secondary" data-act="mailState" data-id="'+esc(o.id)+'">'+esc(t('mailCheck'))+'</button></div>'+(admin?'<div class="row"><select data-order-status="'+esc(o.id)+'">'+['Pending','Confirmed','Processing','Shipped','Delivered','Cancelled'].map(s=>'<option value="'+s+'" '+(s===o.status?'selected':'')+'>'+esc(statusOf(s))+'</option>').join('')+'</select><button data-act="saveStatus" data-id="'+esc(o.id)+'">'+esc(t('save'))+'</button></div>':'<button data-act="reorder" data-id="'+esc(o.id)+'">'+esc(t('reorder'))+'</button>')+'</article>').join('')||'<p>'+esc(t('noOrders'))+'</p>'}
+function orderCards(rows,admin){return rows.map(o=>{
+ const items=Array.isArray(o.items)?o.items:[],qty=items.reduce((a,i)=>a+validQty(i.qty??i.quantity),0);
+ const c=o.customer||{},state=String(o.status||'Pending').toLowerCase();
+ return '<article class="ordercard"><div class="row"><small>'+esc(new Date(o.created_at).toLocaleDateString(lang))+'</small><span class="order-state '+esc(state)+'">'+esc(statusOf(o.status))+'</span></div><p class="order-reference"><small>'+esc(t('orderRef'))+'</small><br><b dir="ltr">'+esc(o.id)+'</b></p>'+(admin?'<p><strong>'+esc(c.company||c.name||'—')+'</strong></p><details class="order-info"><summary>'+esc(t('orderDetails'))+'</summary><div class="order-data">'+['name','company','email','phone','address','notes'].map(k=>'<p><b>'+esc(t(k))+':</b> '+esc(c[k]||'—')+'</p>').join('')+'</div></details>':'')+'<details class="order-info"><summary>'+esc(t('orderLines'))+' ('+items.length+' · '+qty+' '+esc(t('casesShort'))+')</summary><ul>'+items.map(i=>'<li>'+esc(itemName(i))+' × '+esc(i.qty??i.quantity??0)+'</li>').join('')+'</ul></details><div class="buttonrow"><button class="secondary" data-act="orderPdf" data-id="'+esc(o.id)+'">'+esc(t('downloadPdf'))+'</button><button class="secondary" data-act="mailState" data-id="'+esc(o.id)+'">'+esc(t('mailCheck'))+'</button></div>'+(admin?'<div class="row"><select aria-label="'+esc(t('status'))+'" data-order-status="'+esc(o.id)+'">'+['Pending','Confirmed','Processing','Shipped','Delivered','Cancelled'].map(s=>'<option value="'+s+'" '+(s===o.status?'selected':'')+'>'+esc(statusOf(s))+'</option>').join('')+'</select><button data-act="saveStatus" data-id="'+esc(o.id)+'">'+esc(t('save'))+'</button></div>':'<button data-act="reorder" data-id="'+esc(o.id)+'">'+esc(t('reorder'))+'</button>')+'</article>';
+ }).join('')||'<p>'+esc(t('noOrders'))+'</p>'}
+
 async function showOrders(admin){if(!db||!user||admin&&!isOwner)return;const uid=user.id,requestedMode=mode;statusMsg('loading');try{const result=await getOrders(admin);if(user?.id!==uid||mode!==requestedMode||admin&&!adminAllowed())return;orders=result;const el=$('accountContent');if(!el)return;el.innerHTML=(admin?'<input id="orderSearch" data-ph="searchOrders" placeholder="'+esc(t('searchOrders'))+'">':'')+'<div id="orderCards">'+orderCards(orders,admin)+'</div>';if(admin)$('orderSearch').oninput=()=>{const s=normalize($('orderSearch').value);$('orderCards').innerHTML=orderCards(orders.filter(o=>normalize(JSON.stringify(o)).includes(s)),true)};statusMsg('')}catch{statusMsg('error')}}
 async function saveStatus(id){if(!isOwner)return;const el=[...document.querySelectorAll('[data-order-status]')].find(e=>e.dataset.orderStatus===id);if(!el)return;try{const {error}=await db.rpc('velvet13_set_status',{p_id:id,p_status:el.value});if(error)throw error;await fetchCatalog();if(mode==='admin'&&adminAllowed())await adminLoad('orders');statusMsg('savedOk')}catch{statusMsg('error')}}
 async function inventory(){if(adminAllowed())await adminLoad('inventory')}
@@ -3152,22 +3295,30 @@ async function fetchCatalog(){
  })();return catalogTask;
 }
 function reopen(){if(mode==='cart')openCart();else if(mode==='quick')quick();else if(mode==='calculator')calculator();else if(mode==='detail')details($('modalBody').dataset.detail);else if(mode==='compare')compare();else if(mode==='account')openAccount();else if(mode==='admin')admin();else if(mode==='recovery')recovery();else if(mode==='receipt'&&lastOrder)receipt(lastOrder.id);else if(mode==='bulk')bulk()}
-document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-category],[data-need]');if(!b)return;const id=b.dataset.id,a=b.dataset.act;if(b.dataset.category){setFilter(b.dataset.category);return}if(b.dataset.need){reset(false);need=b.dataset.need;render();$('catalog').scrollIntoView();return}switch(a){case 'caseCalc':calculator(id);break;case 'printDraft':printDraft();break;case 'orderPdf':await downloadPdf(id);break;case 'mailState':await mailState(id);break;case 'plus':setQty(id,q(id)+1);break;case 'minus':setQty(id,q(id)-1);break;case 'remove':setQty(id,0);break;case 'fav':fav.has(id)?fav.delete(id):fav.add(id);persist();render();break;case 'details':$('suggestions').hidden=true;details(id);break;case 'export':exportCart();break;case 'clear':cart={};persist();render();renderCart();break;case 'account':await openAccount();break;case 'retryConnection':if(db)await fetchCatalog();else await connectVelvet();break;case 'resetpass':await resetPass();break;case 'logout':await db.auth.signOut();user=null;isOwner=false;orders=[];wipeAdmin();await openAccount();break;case 'admin':await admin();break;case 'adminOrders':await adminLoad('orders');break;case 'myorders':await showOrders(false);break;case 'inventory':await inventory();break;case 'saveStatus':await saveStatus(id);break;case 'reorder':{const o=orders.find(x=>x.id===id);if(o)for(const i of o.items){if(bySKU.has(i.sku))cart[i.sku]=validQty(q(i.sku)+Number(i.qty??i.quantity??0))}persist();render();openCart();break}case 'exportOrders':if(isOwner){try{const rows=await getOrders(true);download('Velvet-orders.csv',[[t('sku'),t('date'),t('status'),t('name'),t('company'),t('email'),t('phone'),t('address'),t('notes'),t('products')],...rows.map(o=>[o.id,o.created_at,o.status,o.customer?.name,o.customer?.company,o.customer?.email,o.customer?.phone,o.customer?.address,o.customer?.notes,JSON.stringify(o.items)])])}catch{statusMsg('error')}}break;}})
+document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-category],[data-need]');if(!b)return;const id=b.dataset.id,a=b.dataset.act;if(b.dataset.category){setFilter(b.dataset.category);return}if(b.dataset.need){reset(false);need=b.dataset.need;render();$('catalog').scrollIntoView();return}switch(a){case 'caseCalc':calculator(id);break;case 'printDraft':printDraft();break;case 'orderPdf':await downloadPdf(id);break;case 'mailState':await mailState(id);break;case 'plus':setQty(id,q(id)+1);break;case 'minus':setQty(id,q(id)-1);break;case 'remove':setQty(id,0);break;case 'fav':fav.has(id)?fav.delete(id):fav.add(id);persist();render();break;case 'details':$('suggestions').hidden=true;details(id);break;case 'export':exportCart();break;case 'clear':cart={};persist();render();renderCart();break;case 'account':await openAccount();break;case 'retryConnection':if(db)await fetchCatalog();else await connectVelvet();break;case 'resetpass':await resetPass();break;case 'logout':orderDraft={};await db.auth.signOut();user=null;isOwner=false;orders=[];wipeAdmin();await openAccount();break;case 'admin':await admin();break;case 'adminOrders':await adminLoad('orders');break;case 'myorders':await showOrders(false);break;case 'inventory':await inventory();break;case 'saveStatus':await saveStatus(id);break;case 'reorder':{const o=orders.find(x=>x.id===id);if(o)for(const i of o.items){if(bySKU.has(i.sku))cart[i.sku]=validQty(q(i.sku)+Number(i.qty??i.quantity??0))}persist();render();openCart();break}case 'exportOrders':if(isOwner){try{const rows=await getOrders(true);download('Velvet-orders.csv',[[t('sku'),t('date'),t('status'),t('name'),t('company'),t('email'),t('phone'),t('address'),t('notes'),t('products')],...rows.map(o=>[o.id,o.created_at,o.status,o.customer?.name,o.customer?.company,o.customer?.email,o.customer?.phone,o.customer?.address,o.customer?.notes,JSON.stringify(o.items)])])}catch{statusMsg('error')}}break;}})
 document.addEventListener('change',e=>{if(e.target.dataset.qty)setQty(e.target.dataset.qty,e.target.value);if(e.target.dataset.cmp){const id=e.target.dataset.cmp;if(e.target.checked&&cmp.size>=4){e.target.checked=false;return}e.target.checked?cmp.add(id):cmp.delete(id);$('compareCount').textContent=cmp.size}})
 $('language').onchange=()=>{lang=$('language').value;store('velvet13-language',lang);localize()};for(const id of ['category','color','material','size','search','saved','chosen','sort'])$(id).addEventListener(['search','size'].includes(id)?'input':'change',()=>{limit=36;render()});
-$('deptToggle').onclick=()=>{allDepts=!allDepts;renderDepartments()};$('reset').onclick=()=>reset();$('view').onclick=()=>{listMode=!listMode;render()};$('compare').onclick=compare;$('more').onclick=()=>{limit+=36;render()};$('browse').onclick=$('searchGo').onclick=()=>$('catalog').scrollIntoView();$('search').onkeydown=e=>{if(e.key==='Enter')$('catalog').scrollIntoView()};$('quickBtn').onclick=quick;$('calcBtn').onclick=()=>calculator();$('calc2').onclick=()=>calculator();$('quick2').onclick=quick;$('bulkBtn').onclick=bulk;$('showAllBtn').onclick=()=>{reset();$('catalog').scrollIntoView()};$('search').addEventListener('input',updateSuggestions);$('searchGo').addEventListener('click',()=>{$('suggestions').hidden=true});document.addEventListener('click',e=>{if(!e.target.closest('.search-wrap'))$('suggestions').hidden=true});$('quoteBtn').onclick=$('cartBtn').onclick=$('sticky').onclick=openCart;$('accountBtn').onclick=openAccount;$('close').onclick=()=>$('modal').close();$('modal').onclose=()=>{wipeAdmin();$('modal').classList.toggle('admin-mode',false);mode='';$('modalBody').innerHTML='';$('modalStatus').textContent=''};
+$('deptToggle').onclick=()=>{allDepts=!allDepts;renderDepartments()};$('reset').onclick=()=>reset();$('view').onclick=()=>{listMode=!listMode;render()};$('compare').onclick=compare;$('more').onclick=()=>{limit+=36;render()};$('browse').onclick=$('searchGo').onclick=()=>$('catalog').scrollIntoView();$('search').onkeydown=e=>{if(e.key==='Enter')$('catalog').scrollIntoView()};$('quickBtn').onclick=quick;$('calcBtn').onclick=()=>calculator();$('calc2').onclick=()=>calculator();$('quick2').onclick=quick;$('bulkBtn').onclick=bulk;$('showAllBtn').onclick=()=>{reset();$('catalog').scrollIntoView()};$('search').addEventListener('input',updateSuggestions);$('searchGo').addEventListener('click',()=>{$('suggestions').hidden=true});document.addEventListener('click',e=>{if(!e.target.closest('.search-wrap'))$('suggestions').hidden=true});$('quoteBtn').onclick=$('cartBtn').onclick=$('sticky').onclick=openCart;$('accountBtn').onclick=openAccount;function finishModal(){keepOrderDraft();wipeAdmin();$('modal').classList.toggle('admin-mode',false);mode='';$('modalBody').innerHTML='';$('modalStatus').textContent=''}
+function closeModal(){finishModal();$('modal').close()}
+$('close').onclick=closeModal;$('modal').onclose=()=>{if(!$('modal').open&&mode)finishModal()};
+$('filterToggle').onclick=()=>{const open=$('filterToggle').getAttribute('aria-expanded')!=='true';$('filtersPanel').classList.toggle('filters-open',open);$('filterToggle').setAttribute('aria-expanded',String(open))};
+$('fastFavorites').onclick=()=>{reset(false);$('saved').checked=true;render();$('catalog').scrollIntoView()};
+$('fastReorder').onclick=openAccount;
+$('fastQuick').onclick=quick;
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.photo'))e.target.closest('.photo').innerHTML='<small>'+esc(t('photoFallback'))+'</small>'},true);
 // V16 management workspace: all privileged operations are checked inside PostgreSQL.
 // No private snapshot is written to localStorage, service worker or public catalog.
 const A16={
  dash:['Overview','نظرة عامة','Resumen'],items:['Items','الأصناف','Artículos'],customers:['Customers','العملاء','Clientes'],suppliers:['Suppliers','الموردون','Proveedores'],inventory:['Inventory','المخزون','Inventario'],orders:['Orders','الطلبات','Pedidos'],alerts:['Stock alerts','تنبيهات المخزون','Alertas de stock'],history:['Stock movements','حركة المخزون','Movimientos de stock'],refresh:['Refresh','تحديث','Actualizar'],back:['My account','حسابي','Mi cuenta'],addItem:['New item','إضافة صنف','Nuevo artículo'],addSupplier:['New supplier','إضافة مورد','Nuevo proveedor'],edit:['Edit','تعديل','Editar'],archive:['Archive','أرشفة','Archivar'],restore:['Restore','استعادة','Restaurar'],active:['Active','نشط','Activo'],archived:['Archived','مؤرشف','Archivado'],all:['All','الكل','Todos'],search:['Search records…','البحث في السجلات…','Buscar registros…'],none:['No records found','لا توجد سجلات','No hay registros'],error:['Unable to complete the action. Refresh and try again. Check the V16 migration if the problem persists.','تعذر إتمام العملية. حدّث وحاول مرة أخرى. تحقق من ترقية قاعدة البيانات V16 إذا استمرت المشكلة.','No se pudo completar la acción. Actualiza y vuelve a intentar. Comprueba la migración V16 si persiste.'],loading:['Loading company data…','جاري تحميل بيانات الشركة…','Cargando datos de la empresa…'],saved:['Changes saved','تم حفظ التغييرات','Cambios guardados'],sku:['SKU','كود الصنف','SKU'],name:['Name','الاسم','Nombre'],en:['English product name','اسم الصنف بالإنجليزية','Nombre en inglés'],ar:['Arabic product name','اسم الصنف بالعربية','Nombre en árabe'],es:['Spanish product name','اسم الصنف بالإسبانية','Nombre en español'],category:['Category','القسم','Categoría'],pack:['Pack size (e.g. 1,000 Ct)','حجم العبوة (مثال: 1000 قطعة)','Tamaño del paquete (ej. 1,000 un.)'],threshold:['Low-stock threshold (cases)','حد تنبيه المخزون (كراتين)','Umbral de stock bajo (cajas)'],location:['Warehouse / shelf location','المخزن / موقع الرف','Almacén / ubicación'],supplier:['Supplier','المورد','Proveedor'],noSupplier:['Not assigned','غير محدد','Sin asignar'],photo:['HTTPS photo URL (optional)','رابط الصورة HTTPS (اختياري)','URL HTTPS de foto (opcional)'],license:['Photo source / permission','مصدر الصورة / الإذن','Fuente / permiso de foto'],verify:['I confirm the photo matches the item and we have permission.','أؤكد تطابق الصورة ووجود إذن باستخدامها.','Confirmo coincidencia y permiso de uso.'],stock:['Available cases','الكراتين المتاحة','Cajas disponibles'],unknown:['Not counted','لم يُجرد','Sin contar'],low:['Low stock','مخزون منخفض','Stock bajo'],out:['Out of stock','نفد المخزون','Agotado'],ok:['Stock OK','مخزون كافٍ','Stock suficiente'],adjust:['Adjust stock','تعديل المخزون','Ajustar stock'],count:['Set actual available count','تسجيل الرصيد الفعلي المتاح','Fijar saldo disponible'],receive:['Receive cases','استلام كراتين','Recibir cajas'],issue:['Issue cases','صرف كراتين','Retirar cajas'],qty:['Quantity (cases)','الكمية (كراتين)','Cantidad (cajas)'],reason:['Reason / reference','سبب الحركة / المرجع','Motivo / referencia'],before:['Before','قبل','Antes'],after:['After','بعد','Después'],date:['Date','التاريخ','Fecha'],order:['Order reference','مرجع الطلب','Pedido'],contact:['Contact person','مسؤول التواصل','Contacto'],company:['Company','الشركة','Empresa'],email:['Email','البريد الإلكتروني','Correo'],phone:['Phone','الهاتف','Teléfono'],address:['Address','العنوان','Dirección'],notes:['Private notes','ملاحظات داخلية','Notas privadas'],confirmed:['Email confirmed','البريد مؤكد','Correo confirmado'],unconfirmed:['Email unconfirmed','البريد غير مؤكد','Correo sin confirmar'],lastOrder:['Last order','آخر طلب','Último pedido'],orderCount:['Orders received','الطلبات المستلمة','Pedidos recibidos'],pending:['Pending orders','طلبات معلقة','Pedidos pendientes'],export:['Export CSV','تصدير CSV','Exportar CSV'],save:['Save','حفظ','Guardar'],cancel:['Cancel','إلغاء','Cancelar'],archiveConfirm:['Archive this record? Existing orders will be preserved.','أرشفة هذا السجل؟ ستبقى الطلبات القديمة محفوظة.','¿Archivar este registro? Los pedidos anteriores se conservan.'],stockHint:['Available stock is counted in cases/packs, after confirmed orders. Uncounted items do not trigger alerts.','الرصيد المتاح بالكراتين/العبوات بعد خصم الطلبات المؤكدة. الأصناف غير المجرودة لا تصدر تنبيهًا.','El saldo disponible se mide en cajas/paquetes tras pedidos confirmados. Los artículos sin conteo no generan alertas.'],historyHint:['Latest 200 recorded stock movements. Order confirmations and cancellations are included.','آخر 200 حركة مسجلة، تشمل تأكيد وإلغاء الطلبات.','Últimos 200 movimientos registrados, incluidas confirmaciones y cancelaciones.'],customerHint:['Registered customers and latest order details. Edits are internal and do not change original orders or login credentials.','العملاء المسجلون وبيانات أحدث طلب. التعديلات داخلية ولا تغير الطلبات الأصلية أو بيانات الدخول.','Clientes registrados y datos del último pedido. Los cambios son internos y no alteran pedidos originales ni credenciales.'],itemHint:['Archive hides a product from new orders. Restore to list it again. SKU cannot change after creation.','الأرشفة تخفي الصنف من الطلبات الجديدة. الاستعادة تعيده للمتجر. لا يتغير كود الصنف بعد الإنشاء.','Archivar oculta un artículo de pedidos nuevos. Restaurar lo vuelve a mostrar. El SKU no cambia después de crearlo.'],stockConflict:['Stock changed or the count is invalid. Refresh before trying again.','تغير الرصيد أو الكمية غير صالحة. حدّث البيانات قبل المحاولة.','El stock cambió o la cantidad no es válida. Actualiza antes de intentar.'],snapshotOffline:['Live catalog unavailable. Please reconnect before submitting an order.','الكتالوج المباشر غير متاح. أعد الاتصال قبل إرسال الطلب.','Catálogo en vivo no disponible. Reconecta antes de enviar un pedido.'],removedCart:['Unavailable items were removed from the order. Review your quantities.','تم حذف الأصناف غير المتاحة من الطلب. راجع الكميات.','Se quitaron artículos no disponibles. Revisa las cantidades.'],retryCatalog:['Refresh live catalog','تحديث الكتالوج المباشر','Actualizar catálogo en vivo'],signedOut:['Sign in with the authorized manager account.','سجّل الدخول بحساب مدير الشركة المصرح له.','Inicia sesión con la cuenta de gerente autorizada.']
 };
+Object.assign(A16,{"menu": ["Management menu", "قائمة الإدارة", "Menú de administración"], "reports": ["Reports", "التقارير", "Informes"], "allTime": ["All dates", "كل الفترات", "Todas las fechas"], "last30": ["Last 30 days", "آخر 30 يومًا", "Últimos 30 días"], "last90": ["Last 90 days", "آخر 90 يومًا", "Últimos 90 días"], "ordersTotal": ["Orders in period", "الطلبات خلال الفترة", "Pedidos del período"], "casesRequested": ["Cases requested (non-cancelled)", "الكراتين المطلوبة (غير الملغاة)", "Cajas solicitadas (no canceladas)"], "topItems": ["Most requested items", "أكثر الأصناف طلبًا", "Artículos más solicitados"], "topCustomers": ["Customers by order count", "العملاء حسب عدد الطلبات", "Clientes por número de pedidos"], "reportHint": ["Based on stored order requests, not invoices or sales revenue. Cancelled requests are excluded from item and customer rankings.", "حسب طلبات الشراء المسجلة، وليست فواتير أو إيرادات. تُستبعد الطلبات الملغاة من ترتيب الأصناف والعملاء.", "Basado en solicitudes registradas, no facturas ni ingresos. Se excluyen pedidos cancelados de las clasificaciones."], "period": ["Period", "الفترة", "Período"], "status": ["Status", "الحالة", "Estado"], "prev": ["Previous", "السابق", "Anterior"], "next": ["Next", "التالي", "Siguiente"], "records": ["Records", "سجلات", "Registros"], "page": ["Page", "صفحة", "Página"], "byCases": ["Cases", "كراتين", "Cajas"], "byOrders": ["Orders", "طلبات", "Pedidos"], "chooseStatus": ["All statuses", "كل الحالات", "Todos los estados"], "notAvailable": ["Not available", "غير متاح", "No disponible"]});
+A16.printReport=['Print / save PDF report','طباعة / حفظ تقرير PDF','Imprimir / guardar informe PDF'];
 const at=k=>A16[k]?.[lang==='ar'?1:lang==='es'?2:0]??k;
 for(const l of ['en','ar','es'])for(const k of ['snapshotOffline','removedCart','retryCatalog'])UI[l][k]=A16[k][l==='ar'?1:l==='es'?2:0];
-let a16=null,adminTab='dash',adminReq=0,adminBusy=false,adminOrders=[],adminFilter='active';
+let a16=null,adminTab='dash',adminReq=0,adminBusy=false,adminOrders=[],adminFilter='active',adminPage=1,adminStatus='',adminPeriod='all',adminMenuOpen=true;
 const adminAllowed=()=>!!(db&&user&&isOwner&&String(user.email).toLowerCase()==='velvetusa@outlook.com'&&window.navigator?.onLine!==false);
 const adminCurrent=(generation,uid)=>adminAllowed()&&mode==='admin'&&adminReq===generation&&user?.id===uid;
-function wipeAdmin(){a16=null;adminOrders=[];orders=[];adminReq++;adminBusy=false;}
+function wipeAdmin(){a16=null;adminOrders=[];orders=[];adminReq++;adminBusy=false;adminPage=1;adminMenuOpen=true;adminPeriod='all';adminStatus='';}
 function aBtn(key,action,id='',klass='secondary'){return '<button type="button" class="'+klass+'" data-admin="'+esc(action)+'" data-key="'+esc(id)+'">'+esc(at(key))+'</button>'}
 function aInput(key,name,value='',type='text',required=false,extra=''){return '<label class="field">'+esc(at(key))+'<input name="'+esc(name)+'" type="'+type+'" value="'+esc(value??'')+'" '+(required?'required ':'')+extra+'></label>'}
 function aText(key,name,value=''){return '<label class="field">'+esc(at(key))+'<textarea name="'+name+'" maxlength="1000">'+esc(value??'')+'</textarea></label>'}
@@ -3178,11 +3329,33 @@ function aStock(p){return p.stock==null?'unknown':p.stock===0?'out':p.stock<=p.r
 function aAlerts(){return (a16?.products||[]).filter(p=>p.active&&['low','out'].includes(aStock(p)))}
 function aSup(p){return a16?.suppliers.find(s=>s.id===p.supplier_id)?.name||at('noSupplier')}
 function aPill(k){return '<span class="a-pill a-'+k+'">'+esc(at(k))+'</span>'}
-function aTable(headers,rows){return rows.length?'<div class="a-table-scroll"><table class="a-table"><thead><tr>'+headers.map(x=>'<th scope="col">'+esc(at(x))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<p class="a-empty">'+esc(at('none'))+'</p>'}
+function aTable(headers,rows){return rows.length?'<div class="a-table-scroll"><table class="a-table"><thead><tr>'+headers.map(x=>'<th scope="col">'+esc(at(x))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>'<td data-label="'+esc(at(headers[i]))+'" class="'+(['edit','adjust'].includes(headers[i])?'a-actions':'')+'"><div class="a-cell">'+c+'</div></td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<p class="a-empty">'+esc(at('none'))+'</p>'}
+const ADMIN_PAGE_SIZE=30;
+function aPaged(rows,renderer){let pages=Math.max(1,Math.ceil(rows.length/ADMIN_PAGE_SIZE));adminPage=Math.max(1,Math.min(adminPage,pages));const slice=rows.slice((adminPage-1)*ADMIN_PAGE_SIZE,adminPage*ADMIN_PAGE_SIZE);
+ return renderer(slice)+(rows.length>ADMIN_PAGE_SIZE?'<div class="a-pager"><button class="secondary" data-admin="prev" '+(adminPage===1?'disabled':'')+'>'+esc(at('prev'))+'</button><small>'+esc(at('page'))+' '+adminPage+' / '+pages+' · '+rows.length+' '+esc(at('records'))+'</small><button class="secondary" data-admin="next" '+(adminPage>=pages?'disabled':'')+'>'+esc(at('next'))+'</button></div>':'')}
+function aReportData(){
+ const cutoff=adminPeriod==='all'?null:Date.now()-Number(adminPeriod)*86400000;
+ const rows=adminOrders.filter(o=>cutoff===null||new Date(o.created_at).getTime()>=cutoff);
+ const items=new Map(),customers=new Map(),statuses=new Map();let cases=0;
+ for(const o of rows){const st=String(o.status||'Pending');statuses.set(st,(statuses.get(st)||0)+1);if(st.toLowerCase()==='cancelled')continue;
+  const key=String(o.customer_id||o.customer?.email||o.id),name=o.customer?.company||o.customer?.name||o.customer?.email||key;
+  const customer=customers.get(key)||{key,name,count:0};customer.count++;customers.set(key,customer);
+  for(const i of Array.isArray(o.items)?o.items:[]){const n=validQty(i.qty??i.quantity);if(!n)continue;cases+=n;const line=items.get(i.sku)||{key:i.sku,name:itemName(i),count:0};line.count+=n;items.set(i.sku,line)}
+ }
+ const rank=m=>[...m.values()].sort((a,b)=>b.count-a.count||String(a.key).localeCompare(String(b.key)));
+ return {total:rows.length,cases,items:rank(items),customers:rank(customers),statuses:[...statuses]};
+}
+function aPrintReport(){if(!adminAllowed()||!a16||adminTab!=='reports')return;const d=aReportData(),w=window.open('','_blank');if(!w){$('modalStatus').textContent=t('invalid');return}
+ const table=(title,rows,unit)=>'<h2>'+esc(at(title))+'</h2><table><thead><tr><th>'+esc(at('name'))+'</th><th>'+esc(at(unit))+'</th></tr></thead><tbody>'+rows.map(x=>'<tr><td>'+esc(x.name)+'</td><td>'+esc(x.count)+'</td></tr>').join('')+'</tbody></table>';
+ w.document.write('<!doctype html><html lang="'+lang+'" dir="'+(lang==='ar'?'rtl':'ltr')+'"><head><meta charset="utf-8"><title>Velvet — '+esc(at('reports'))+'</title><style>body{font:14px system-ui,Arial;color:#0c2944;max-width:850px;margin:25px auto;padding:15px}h1{background:#0a233a;color:white;padding:15px}table{width:100%;border-collapse:collapse;margin-bottom:20px}th,td{border:1px solid #dce3e9;text-align:start;padding:8px}th{background:#ecf2f7}td{overflow-wrap:anywhere}button{padding:10px}@media print{button{display:none}tr{break-inside:avoid}}</style></head><body><h1>Velvet USA Trading</h1><h2>'+esc(at('reports'))+' — '+esc(at(adminPeriod==='all'?'allTime':adminPeriod==='30'?'last30':'last90'))+'</h2><p>'+esc(new Date().toLocaleString(lang))+'</p><p>'+esc(at('reportHint'))+'</p><p><b>'+esc(at('ordersTotal'))+':</b> '+d.total+' · <b>'+esc(at('casesRequested'))+':</b> '+d.cases+'</p><p>'+d.statuses.map(([st,n])=>esc(statusOf(st))+': '+n).join(' · ')+'</p>'+table('topItems',d.items,'byCases')+table('topCustomers',d.customers,'byOrders')+'<button onclick="window.print()">'+esc(at('printReport'))+'</button></body></html>');w.document.close()}
+function aReports(){const d=aReportData(),list=(data,unit)=>data.length?'<ol class="a-report-list">'+data.slice(0,10).map(x=>'<li><span>'+esc(x.name)+'<small>'+esc(unit==='byCases'?x.key:'')+'</small></span><b>'+esc(x.count)+' '+esc(at(unit))+'</b></li>').join('')+'</ol>':'<p class="a-empty">'+esc(at('none'))+'</p>';
+ return '<p class="muted">'+esc(at('reportHint'))+'</p><div class="a-report-tools"><label>'+esc(at('period'))+'<select id="aPeriod">'+[['all','allTime'],['30','last30'],['90','last90']].map(([v,k])=>'<option value="'+v+'" '+(adminPeriod===v?'selected':'')+'>'+esc(at(k))+'</option>').join('')+'</select></label>'+aBtn('export','export')+'<button type="button" class="secondary" data-admin="printReport">'+esc(at('printReport'))+'</button></div><div class="a-report-count"><div><strong>'+d.total+'</strong>'+esc(at('ordersTotal'))+'</div><div><strong>'+d.cases+'</strong>'+esc(at('casesRequested'))+'</div>'+d.statuses.map(([st,n])=>'<div><strong>'+n+'</strong>'+esc(statusOf(st))+'</div>').join('')+'</div><h3>'+esc(at('topItems'))+'</h3>'+list(d.items,'byCases')+'<h3>'+esc(at('topCustomers'))+'</h3>'+list(d.customers,'byOrders');
+}
+
 function aToolbar(add='',filter=false){return '<div class="a-tools"><input id="aSearch" aria-label="'+esc(at('search'))+'" placeholder="'+esc(at('search'))+'">'+(filter?'<select id="aFilter" aria-label="'+esc(at('active'))+'">'+['active','archived','all'].map(x=>'<option value="'+x+'" '+(x===adminFilter?'selected':'')+'>'+esc(at(x))+'</option>').join('')+'</select>':'')+add+aBtn('export','export')+'</div><div id="aResults"></div>'}
 function aStats(){const ps=a16.products.filter(p=>p.active),vals=[['items',ps.length,'items'],['customers',a16.customers.length,'customers'],['suppliers',a16.suppliers.filter(s=>s.active).length,'suppliers'],['pending',a16.pending,'orders'],['alerts',aAlerts().length,'alerts'],['unknown',ps.filter(p=>p.stock==null).length,'inventory']];return '<div class="a-stats">'+vals.map(([k,v,tab])=>'<button type="button" class="a-stat '+(k==='alerts'&&v?'a-warn':'')+'" data-admin="tab" data-key="'+tab+'"><strong>'+esc(v)+'</strong><span>'+esc(at(k))+'</span></button>').join('')+'</div>'}
 function aRows(){
- const query=normalize($('aSearch')?.value||'');
+ const query=normalize(adminTab==='dash'?'':$('aSearch')?.value||'');
  const matches=x=>!query||normalize(JSON.stringify(x)).includes(query);
  const active=x=>adminFilter==='all'||x.active===(adminFilter==='active');
  let rows,headers,render;
@@ -3203,36 +3376,41 @@ function aRows(){
   rows=a16.movements.filter(matches);headers=['date','sku','before','after','reason','order'];
   render=m=>[esc(aDate(m.created_at)),esc(m.sku),esc(m.before_qty??at('unknown')),esc(m.after_qty??at('unknown')),esc(m.reason),esc(m.order_id||'—')];
  }else if(adminTab==='orders'){
-  rows=adminOrders.filter(matches);return orderCards(rows,true);
+  rows=adminOrders.filter(o=>matches(o)&&(!adminStatus||o.status===adminStatus));return aPaged(rows,rs=>orderCards(rs,true));
  }else return '';
- return aTable(headers,rows.map(render));
+ return aPaged(rows,rs=>aTable(headers,rs.map(render)));
 }
 function adminRender(){
  if(!adminAllowed()||!a16||mode!=='admin')return;
  const el=$('accountContent');if(!el)return;
- const tabs=['dash','orders','items','customers','suppliers','inventory','alerts','history'];
- $('aNav').innerHTML=tabs.map(k=>'<button type="button" data-admin="tab" data-key="'+k+'" class="'+(adminTab===k?'':'secondary')+'" aria-pressed="'+(adminTab===k)+'">'+esc(at(k))+(k==='alerts'&&aAlerts().length?' ('+aAlerts().length+')':'')+'</button>').join('');
+ const tabs=['dash','orders','items','customers','suppliers','inventory','alerts','history','reports'];
+ const glyphs={dash:'▦',orders:'▤',items:'▣',customers:'♧',suppliers:'⇄',inventory:'▥',alerts:'!',history:'↺',reports:'▧'};
+ $('aNav').innerHTML=tabs.map(k=>'<button type="button" data-admin="tab" data-key="'+k+'" class="'+(adminTab===k?'':'secondary')+'" aria-pressed="'+(adminTab===k)+'"><span class="a-glyph" aria-hidden="true">'+glyphs[k]+'</span><span class="a-label">'+esc(at(k))+'</span>'+(k==='alerts'&&aAlerts().length?'<span class="a-count">'+aAlerts().length+'</span>':'')+'<span aria-hidden="true">›</span></button>').join('');
+ $('aNav').classList.toggle('menu-collapsed',!adminMenuOpen);$('aMenuToggle').setAttribute('aria-expanded',String(adminMenuOpen));$('aMenuCurrent').textContent=at(adminTab);
  const hint={items:'itemHint',customers:'customerHint',inventory:'stockHint',alerts:'stockHint',history:'historyHint'};
- el.innerHTML='<h3>'+esc(at(adminTab))+'</h3>'+(hint[adminTab]?'<p class="muted">'+esc(at(hint[adminTab]))+'</p>':'')+(adminTab==='dash'?aStats()+'<h3>'+esc(at('alerts'))+'</h3>'+aRows():aToolbar(adminTab==='items'?aBtn('addItem','addItem','',''):adminTab==='suppliers'?aBtn('addSupplier','addSupplier','',''):'',['items','suppliers','inventory'].includes(adminTab)));
+ const statusFilter='<label class="field">'+esc(at('status'))+'<select id="aOrderStatus"><option value="">'+esc(at('chooseStatus'))+'</option>'+['Pending','Confirmed','Processing','Shipped','Delivered','Cancelled'].map(st=>'<option value="'+st+'" '+(st===adminStatus?'selected':'')+'>'+esc(statusOf(st))+'</option>').join('')+'</select></label>';
+ el.innerHTML='<h3>'+esc(at(adminTab))+'</h3>'+(hint[adminTab]?'<p class="muted">'+esc(at(hint[adminTab]))+'</p>':'')+(adminTab==='dash'?aStats()+'<h3>'+esc(at('alerts'))+'</h3><div id="aResults">'+aRows()+'</div>':adminTab==='reports'?aReports():(adminTab==='orders'?statusFilter:'')+aToolbar(adminTab==='items'?aBtn('addItem','addItem','',''):adminTab==='suppliers'?aBtn('addSupplier','addSupplier','',''):'',['items','suppliers','inventory'].includes(adminTab)));
+ if(adminTab==='reports'){$('aPeriod').onchange=()=>{adminPeriod=$('aPeriod').value;adminRender()};return}
  if($('aResults')&&adminTab!=='dash'){
-  $('aResults').innerHTML=aRows();$('aSearch').oninput=()=>{$('aResults').innerHTML=aRows()};
-  if(['items','suppliers','inventory'].includes(adminTab))$('aFilter').onchange=()=>{adminFilter=$('aFilter').value;$('aResults').innerHTML=aRows()};
+  $('aResults').innerHTML=aRows();$('aSearch').oninput=()=>{adminPage=1;$('aResults').innerHTML=aRows()};
+  if(['items','suppliers','inventory'].includes(adminTab))$('aFilter').onchange=()=>{adminFilter=$('aFilter').value;adminPage=1;$('aResults').innerHTML=aRows()};
+  if(adminTab==='orders')$('aOrderStatus').onchange=()=>{adminStatus=$('aOrderStatus').value;adminPage=1;$('aResults').innerHTML=aRows()};
  }
 }
 async function adminLoad(tab=adminTab){
  if(!adminAllowed()||mode!=='admin')return;
- adminTab=tab;adminFilter='active';const req=++adminReq,uid=user.id;
+ if(tab!==adminTab){adminPage=1;adminStatus='';adminPeriod='all'}adminTab=tab;adminFilter='active';const req=++adminReq,uid=user.id;
  $('accountContent').innerHTML='<p role="status">'+esc(at('loading'))+'</p>';
  try{
   const {data,error}=await db.rpc('velvet16_snapshot');if(error||!data||!Array.isArray(data.products))throw Error();
-  let ord=[];if(tab==='orders')ord=await getOrders(true);
+  let ord=[];if(['orders','reports'].includes(tab))ord=await getOrders(true);
   if(!adminCurrent(req,uid))return;
   a16=data;adminOrders=ord;if(tab==='orders')orders=ord;adminRender();
  }catch{if(adminCurrent(req,uid))$('accountContent').innerHTML='<p class="notice">'+esc(at('error'))+'</p>'+aBtn('refresh','refresh')}
 }
 async function admin(){
  if(!adminAllowed())return;
- wipeAdmin();adminTab='dash';show('admin','owner','<div class="a-head"><span>Velvet USA Trading · '+esc(user.email)+'</span><div>'+aBtn('refresh','refresh')+aBtn('back','back')+'</div></div><nav id="aNav" class="a-nav" aria-label="'+esc(at('dash'))+'"></nav><section id="accountContent"></section>');
+ wipeAdmin();adminTab='dash';show('admin','owner','<div class="a-head"><span>Velvet USA Trading · '+esc(user.email)+'</span><div>'+aBtn('refresh','refresh')+aBtn('back','back')+'</div></div><div class="a-layout"><div class="a-menu"><button type="button" id="aMenuToggle" class="a-menu-toggle" data-admin="menu" aria-controls="aNav" aria-expanded="true"><span>☰</span><span class="a-menu-title">'+esc(at('menu'))+' · <span id="aMenuCurrent">'+esc(at('dash'))+'</span></span><span aria-hidden="true">⌄</span></button><nav id="aNav" class="a-nav" aria-label="'+esc(at('menu'))+'"></nav></div><section id="accountContent"></section></div>');
  await adminLoad('dash');
 }
 function aForm(title,fields,fn){
@@ -3264,6 +3442,7 @@ function aCustomer(c){if(!c)return;aForm('edit',aInput('email','email',c.email,'
 function aAdjust(p){if(!p)return;aForm('adjust','<p><strong>'+esc(p.sku)+' · '+esc(aLabel(p))+'</strong></p><p>'+esc(at('stock'))+': <b>'+esc(p.stock??at('unknown'))+'</b></p>'+aSelect('adjust','mode',(p.stock==null?['count']:['count','receive','issue']).map(x=>[x,at(x)]),'count')+aInput('qty','qty','','number',true,'min="0" max="100000000" step="1"')+aInput('reason','reason','','text',true,'maxlength="500"')+'<p class="muted">'+esc(at('stockHint'))+'</p>',async f=>{try{await aRpc('velvet16_adjust_stock',{p_sku:p.sku,p_mode:f.get('mode'),p_qty:Number(f.get('qty')),p_expected:p.stock,p_reason:f.get('reason')})}catch{throw Error('stock')}})}
 function aExport(){
  if(!adminAllowed()||!a16)return;
+  if(adminTab==='reports'){const d=aReportData();download('Velvet-report.csv',[[at('period'),adminPeriod],[at('ordersTotal'),d.total],[at('casesRequested'),d.cases],[],[at('status'),at('byOrders')],...d.statuses,[],[at('sku'),at('name'),at('byCases')],...d.items.map(x=>[x.key,x.name,x.count]),[],[at('topCustomers'),at('byOrders')],...d.customers.map(x=>[x.name,x.count])]);return}
  const cols={items:['sku','name_en','name_ar','name_es','category','pack','active','stock','reorder_level','location','supplier_id'],inventory:['sku','name_en','stock','reorder_level','location','active'],alerts:['sku','name_en','stock','reorder_level','location'],suppliers:['name','contact','email','phone','address','notes','active'],customers:['name','company','email','phone','address','notes','confirmed','order_count','last_order'],history:['created_at','sku','before_qty','after_qty','reason','order_id'],orders:['id','created_at','status','customer','items']};
  const rows=({items:a16.products,inventory:a16.products,alerts:aAlerts(),suppliers:a16.suppliers,customers:a16.customers,history:a16.movements,orders:adminOrders})[adminTab];const fields=cols[adminTab];if(rows&&fields)download('Velvet-'+adminTab+'.csv',[fields,...rows.map(r=>fields.map(k=>typeof r[k]==='object'&&r[k]!==null?JSON.stringify(r[k]):r[k]))]);
 }
@@ -3272,7 +3451,9 @@ document.addEventListener('click',async e=>{
  const act=b.dataset.admin,key=b.dataset.key;
  if(adminBusy)return;
  if(act==='back'){wipeAdmin();await openAccount();return}
- if(act==='tab'){await adminLoad(key);return}
+ if(act==='menu'){adminMenuOpen=!adminMenuOpen;$('aNav').classList.toggle('menu-collapsed',!adminMenuOpen);$('aMenuToggle').setAttribute('aria-expanded',String(adminMenuOpen));return}
+  if(act==='tab'){adminMenuOpen=key==='dash';await adminLoad(key);return}
+  if(act==='prev'||act==='next'){adminPage+=act==='next'?1:-1;if($('aResults'))$('aResults').innerHTML=aRows();return}
  if(act==='refresh'){await adminLoad();return}
  if(!a16)return;
  const p=a16.products.find(x=>x.sku===key),s=a16.suppliers.find(x=>x.id===key);
@@ -3284,6 +3465,7 @@ document.addEventListener('click',async e=>{
  if(act==='editCustomer')return aCustomer(a16.customers.find(x=>x.id===key));
  if(act==='adjust')return aAdjust(p);
  if(act==='export')return aExport();
+  if(act==='printReport')return aPrintReport();
  if((act==='itemActive'&&p)||(act==='supplierActive'&&s)){
   const active=(p||s).active;if(active&&!window.confirm(at('archiveConfirm')))return;
   const uid=user.id,gen=adminReq;adminBusy=true;b.disabled=true;
@@ -3333,7 +3515,7 @@ function connectVelvet(allowAutoRetry=false){
    db.auth.onAuthStateChange(event=>{
     if(db!==client)return;
     if(event==='PASSWORD_RECOVERY')recovery();
-    else if(event==='SIGNED_OUT'){user=null;isOwner=false;orders=[];wipeAdmin();if(mode==='admin')openAccount();refreshConnectionUI();}
+    else if(event==='SIGNED_OUT'){orderDraft={};user=null;isOwner=false;orders=[];wipeAdmin();if(mode==='admin')openAccount();refreshConnectionUI();}
     else if(event==='SIGNED_IN'||event==='TOKEN_REFRESHED')setTimeout(()=>syncUser().catch(()=>{}),0);
    });
    await withDeadline(syncUser());
@@ -3382,16 +3564,24 @@ connectVelvet(true);
   help.hidden=!help.hidden;help.textContent=helpMessage();$p('pwaInstallBtn').setAttribute('aria-expanded',String(!help.hidden));
  });
  $p('pwaReconnect').onclick=()=>{wasOffline=false;refresh();if(!db)connectVelvet(true);else {syncUser().catch(()=>{});fetchCatalog();}};
- $p('pwaHome').onclick=()=>{if($p('modal').open)$p('modal').close();window.scrollTo({top:0,behavior:'smooth'});};
- $p('pwaCatalog').onclick=()=>{if($p('modal').open)$p('modal').close();$p('catalog').scrollIntoView({behavior:'smooth'});};
+ $p('pwaHome').onclick=()=>{if($p('modal').open)closeModal();window.scrollTo({top:0,behavior:'smooth'});};
+ $p('pwaCatalog').onclick=()=>{if($p('modal').open)closeModal();$p('catalog').scrollIntoView({behavior:'smooth'});};
+ $p('pwaSearch').onclick=()=>{if($p('modal').open)closeModal();$p('search').scrollIntoView({block:'center'});$p('search').focus();};
  $p('pwaCart').onclick=openCart;
  $p('pwaAccount').onclick=openAccount;
  $p('language').addEventListener('change',refresh);
- window.addEventListener('online',()=>{wasOffline=false;refresh();if(!db)connectVelvet(true);else {syncUser().catch(()=>{});fetchCatalog();}});window.addEventListener('focus',()=>{if(db&&navigator.onLine)fetchCatalog()});window.addEventListener('offline',()=>{catalogReady=false;if(mode==='admin'){wipeAdmin();$('modal').close()}refresh();refreshConnectionUI()});
+ window.addEventListener('online',()=>{wasOffline=false;refresh();if(!db)connectVelvet(true);else {syncUser().catch(()=>{});fetchCatalog();}});window.addEventListener('focus',()=>{if(db&&navigator.onLine)fetchCatalog()});window.addEventListener('offline',()=>{catalogReady=false;if(mode==='admin'){closeModal()}refresh();refreshConnectionUI()});
  if(m.addEventListener)m.addEventListener('change',refresh);
  refresh();
  if('serviceWorker' in navigator&&window.isSecureContext&&location.protocol!=='file:'){
-  navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(err=>console.warn('Velvet offline catalogue setup unavailable',err.name));
+  let waiting=null,reloading=false;
+   const offer=worker=>{if(worker&&navigator.serviceWorker.controller){waiting=worker;$p('pwaUpdatePanel').hidden=false}};
+   navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).then(reg=>{
+    if(!reg)return;offer(reg.waiting);
+    reg.addEventListener('updatefound',()=>{const worker=reg.installing;if(worker)worker.addEventListener('statechange',()=>{if(worker.state==='installed')offer(reg.waiting||worker)})});
+   }).catch(err=>console.warn('Velvet offline catalogue setup unavailable',err.name));
+   navigator.serviceWorker.addEventListener?.('controllerchange',()=>{if(reloading)location.reload()});
+   $p('pwaUpdateBtn').onclick=()=>{if(!waiting||orderSubmitting||adminBusy||mode)return;if(!window.confirm(t('updateConfirm')))return;reloading=true;waiting.postMessage('VELVET_ACTIVATE_UPDATE');};
  }
 })();
 </script></body></html>
